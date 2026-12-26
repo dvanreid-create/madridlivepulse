@@ -1,0 +1,379 @@
+{
+  "_README": "FEVER BLACK FRIDAY BADGE (Sofia 2026-11-10). SWITCHED OFF: enabled is false and plans is empty, so no badge can appear. To arm it, ALL of: (1) paste Isla Vilches's definitive list into plans (one entry per Fever plan, sku = the number in feverup.com/m/<sku>); (2) check campaign_start/campaign_end; (3) set enabled to true (the JSON value true, not the text \"true\"); (4) push. To switch off again: set enabled to false and push, or set env FEVER_PROMO_OFF=1 on the box. It switches itself off after campaign_end. A badge shows only for a listed sku, only inside the campaign window (and the plan's own from/to if given); if a plan has \"dates\" it shows only on those dates (main calendar cards; shelf tiles have no date so a plan with \"dates\" gets no shelf badge). The badge text is 'Up to 30% off on Fever' in 8 languages (override per plan with \"label\": {\"en\": \"...\"}). Never print a discounted price: only Fever's own page knows it. SHEET READ 2026-11-18 (Isla Vilches Black Friday sheet, Candlelight Concerts tab: Malaga 18 Nov 07:00 to 26 Nov 07:00; Teatro Flamenco 545294 is NOT in the sheet = no discount, no badge); now 19 plans. ARMED 2026-11-18 with the 10 Candlelight plans Fever's Malaga Black Friday page shows discounted that day. RE-CHECK FRI 20 NOV (early sales open for other experiences) and Fri 27 Nov (BF weekend); add plans then; campaign ends 30 Nov. LABELS DO NOT NAME FEVER (Sofia 2026-11-18: our copy must not send people to search for Fever and skip Malaga Live).",
+  "enabled": false,
+  "campaign_start": "2026-11-18",
+  "campaign_end": "2026-12-02",
+  "label": {},
+  "plans": [
+    {
+      "sku": "129317",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-11": 20,
+        "2027-01-15": 20,
+        "2027-02-19": 30
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Serrat. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "643700",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-23": 10,
+        "2027-03-07": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Coldplay vs Ed Sheeran Miramar. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "545643",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-11-29": 30,
+        "2027-01-31": 20,
+        "2027-03-07": 20
+      },
+      "pct_lo": {"2026-11-29": 20},
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). La Ley Innata Miramar. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "656280",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-05": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Mecano. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "466621",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-11-29": 30
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Clasicos del Rock. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "753379",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-12": 10,
+        "2026-12-20": 20,
+        "2027-01-08": 10,
+        "2027-01-23": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). MJ Thyssen. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "643699",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-06": 20,
+        "2026-12-27": 10,
+        "2027-02-28": 30
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Best of the 80s. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "126888",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-20": 10,
+        "2027-01-08": 10,
+        "2027-02-20": 20,
+        "2027-03-13": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Zimmer Premium. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "714520",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-06": 40
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Leiva. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "198778",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-08": 20,
+        "2027-02-28": 30
+      },
+      "pct_lo": {"2027-02-28": 20},
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Morricone. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "746181",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-20": 10,
+        "2027-03-21": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Phil Collins. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "746180",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-26": 10,
+        "2026-12-27": 10
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Christmas Movie Soundtracks. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "792605",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-26": 10,
+        "2027-01-15": 20,
+        "2027-02-19": 30
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). MJ Unicaja. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "404641",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2027-01-17": 20,
+        "2027-02-14": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Ballet of Lights. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "631372",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-26": 20,
+        "2027-02-20": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Jazz Room Sinatra. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "611306",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2027-01-23": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Jazz Room New Orleans. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "405933",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2027-01-08": 10
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Vivaldi Anantara. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "405940",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-26": 20,
+        "2027-01-08": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Zimmer Anantara. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "437202",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2027-01-10": 10
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Coldplay&ID Anantara. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "677232",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-27": 10,
+        "2027-01-09": 10
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Queen vs ABBA Anantara. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "738716",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2027-01-09": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). La Ley Innata Marbella. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "806339",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-12": 30,
+        "2027-01-23": 20,
+        "2027-02-20": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Bad Bunny Thyssen. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "826451",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-27": 20,
+        "2027-01-16": 20,
+        "2027-02-06": 20
+      },
+      "pct_lo": {"2026-12-27": 10, "2027-01-16": 10},
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). LOTR Thyssen. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "88307",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-23": 10,
+        "2027-01-31": 20,
+        "2027-02-21": 30,
+        "2027-03-21": 20
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Vivaldi Miramar. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "555765",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-26": 10,
+        "2027-01-09": 10,
+        "2027-01-16": 20,
+        "2027-03-12": 30
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Queen vs ABBA Unicaja. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "532802",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2027-01-09": 20,
+        "2027-01-16": 20,
+        "2027-03-12": 30
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Coldplay&ID Unicaja. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "259530",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-20": 10
+      },
+      "note": "BF ROUND 2 re-audit 2026-11-26 (Sofia: Fever promos still on after our 25 Nov end). Queen vs The Beatles. Fever date picker read for every date; per-date percent in \"pct\". Multi-session dates may differ by session (not split)."
+    },
+    {
+      "sku": "364214",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-18": 10
+      },
+      "note": "BF re-audit 2026-11-26 (previously unaudited). Candlelight Navidad: Clasicos de Navidad (19:45). Fever date picker read in Edge; single date."
+    },
+    {
+      "sku": "364215",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-18": 20
+      },
+      "note": "BF re-audit 2026-11-26 (previously unaudited). Candlelight Navidad: Bandas Sonoras Navidenas (17:45). Fever date picker read in Edge; single date."
+    },
+    {
+      "sku": "746179",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-26": 10
+      },
+      "note": "BF re-audit 2026-11-26 (previously unaudited). Candlelight: Clasicos Navidenos (19:00). Fever date picker read in Edge; single date."
+    },
+    {
+      "sku": "850545",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2027-01-30": 20,
+        "2027-03-13": 20
+      },
+      "note": "BF 2026-11-26. The Jazz Room: Un viaje al corazon de Cuba (Sala Gold). Fever shows a Black Friday banner and 20% on both dates (30 Jan, 13 Mar 2027), read in Edge. Added to the calendar by hand same day (Sofia)."
+    },
+    {
+      "sku": "677233",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-19": 20,
+        "2026-12-27": 20
+      },
+      "note": "BF 2026-11-28 (Sofia: add plans Fever discounts that we did not badge). Candlelight Tributo a Michael Jackson Marbella. Per-session discount read from Fever session data; the sold-out and undiscounted tiers are ignored (a date may have one undiscounted tier)."
+    },
+    {
+      "sku": "677230",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-19": 20
+      },
+      "note": "BF 2026-11-28 (Sofia: add plans Fever discounts that we did not badge). Candlelight Coldplay vs Ed Sheeran Marbella. Per-session discount read from Fever session data; the sold-out and undiscounted tiers are ignored (a date may have one undiscounted tier)."
+    },
+    {
+      "sku": "826479",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-20": 10,
+        "2027-01-10": 10
+      },
+      "note": "BF 2026-11-28 (Sofia: add plans Fever discounts that we did not badge). Candlelight Disney Journeys Marbella. Per-session discount read from Fever session data; the sold-out and undiscounted tiers are ignored (a date may have one undiscounted tier)."
+    },
+    {
+      "sku": "142331",
+      "from": "2026-11-18",
+      "to": "2026-12-02",
+      "pct": {
+        "2026-12-26": 10
+      },
+      "note": "BF 2026-11-28 (Sofia screenshot of Fever Anantara Candlelight cards). Candlelight Navidad: Bandas Sonoras Navidenas Marbella, 26 Dec 21:00: Fever list 26,00 -> 23,40 (10%)."
+    }
+  ],
+  "_plan_example_NOT_ACTIVE": {
+    "sku": "126888",
+    "from": "2026-11-20",
+    "to": "2026-11-30",
+    "dates": [
+      "2026-12-20"
+    ],
+    "label": {
+      "en": "Up to 30% off on Fever"
+    },
+    "note": "example only; the real entries come from Isla's list"
+  },
+  "bf_hero": false,
+  "bf_hero_until": "2026-12-02",
+  "_bf_hero_note": "Black Friday homepage hero (Sofia 2026-11-18). Shown only while bf_hero is JSON true AND today <= bf_hero_until; after that the ORIGINAL hero (eyebrow pill, trusted-guide H1, acts line, green buy pill) AND the red Christmas pill return by themselves. Hero image: assets/hero-candles-bf.jpg. To switch off early: set bf_hero to false and push."
+}
