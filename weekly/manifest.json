@@ -1,7 +1,7 @@
 {
-  "name": "Málaga Live Weekly",
-  "short_name": "ML Weekly",
-  "description": "This week's Málaga Live newsletter — the week's live music, one tap from your home screen.",
+  "name": "Madrid Live Weekly",
+  "short_name": "Madrid Weekly",
+  "description": "This week's Madrid Live newsletter — the week's live music, one tap from your home screen.",
   "start_url": "/weekly/",
   "scope": "/weekly/",
   "display": "standalone",

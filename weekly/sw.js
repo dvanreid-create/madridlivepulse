@@ -1,4 +1,4 @@
-// Málaga Live Weekly — minimal service worker (enables install; never caches the newsletter
+// Madrid Live Weekly — minimal service worker (enables install; never caches the newsletter
 // so the icon always opens the CURRENT week). Only the /weekly/ shell is cached for offline.
 const C = "mlweekly-shell-v4";
 self.addEventListener("install", e => {
