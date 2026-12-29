@@ -1,7 +1,37 @@
 {
- "A": [],
- "B": [
-  "Flamenco en el Soho: all dates"
+ "A": [
+  "Alejandro Sanz",
+  "Craig David TS5",
+  "Bryan Adams",
+  "Take That"
  ],
- "generated": "2026-12-27T06:32:49Z"
+ "B": [
+  "Tribute to Sinatra & Armstrong",
+  "La Bella y la Bestia, Tributo Musical",
+  "El Rey León, Tributo Musical",
+  "Cenicienta, Tributo Musical",
+  "Morricone & Rota",
+  "Flamenco en el Soho: all dates",
+  "Rancapino Chico",
+  "Farru",
+  "La Mejor Música de Cine",
+  "A Journey to the Heart of New Orleans",
+  "Te Atrevo",
+  "Rodrigo Cuevas",
+  "Dani Martín",
+  "Ultraligera",
+  "Camilo",
+  "Pablo Alborán",
+  "Alice Cooper",
+  "David Bisbal",
+  "Los Delinqüentes",
+  "Lucho RK",
+  "Pecos",
+  "Los Secretos",
+  "La Oreja de Van Gogh",
+  "Melendi",
+  "André Rieu",
+  "Cine Philharmonic"
+ ],
+ "generated": "2026-12-29T23:49:54Z"
 }

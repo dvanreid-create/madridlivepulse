@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Madrid Live Prime — Membership Card</title>
+<title>Málaga Live Prime — Membership Card</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="manifest" href="/prime/pass/manifest.json">
 <meta name="theme-color" content="#0B5E8A">
@@ -48,7 +48,7 @@ body{font-family:"Inter",system-ui,sans-serif;color:#143A4E;background:#0B5E8A;m
 
     <div id="install" class="install">
       <b id="inst_keep">Keep this handy — install it</b>
-      <button id="instbtn" class="instbtn" style="display:none" onclick="doInstall()">⬇ <span id="inst_btn">Install Madrid Live Prime</span></button>
+      <button id="instbtn" class="instbtn" style="display:none" onclick="doInstall()">⬇ <span id="inst_btn">Install Málaga Live Prime</span></button>
       <div id="insttext" style="margin-top:6px"></div>
     </div>
   </div>
@@ -66,7 +66,7 @@ body{font-family:"Inter",system-ui,sans-serif;color:#143A4E;background:#0B5E8A;m
 // returned by prime-status (the member's stored Language), falling back to the
 // ?lang URL param, then English.
 var STR = {
- en:{num:"Member number",live:"Live check",keep:"Keep this handy — install it",instbtn:"Install Madrid Live Prime",
+ en:{num:"Member number",live:"Live check",keep:"Keep this handy — install it",instbtn:"Install Málaga Live Prime",
      enter:"Enter your member number",view:"View my card",
      hint:"<b>In person:</b> show this QR — partners scan it to confirm you're active.<br><b>Online:</b> enter your member number at partner checkouts.",
      hintEntry:"It's on your welcome email and on every bank payment (your reference).",
@@ -75,7 +75,7 @@ var STR = {
      active:["ACTIVE","Membership in good standing."],paused:["PAUSED","Benefits suspended until payment resumes."],
      pending:["Pending activation","Active once your first payment arrives."],inactive:["Not active","This membership isn't active."],
      notfound:["Not found","Check your member number."],err:["Couldn’t check","Try again in a moment."]},
- es:{num:"Número de miembro",live:"Verificación en vivo",keep:"Tenlo a mano — instálalo",instbtn:"Instalar Madrid Live Prime",
+ es:{num:"Número de miembro",live:"Verificación en vivo",keep:"Tenlo a mano — instálalo",instbtn:"Instalar Málaga Live Prime",
      enter:"Introduce tu número de miembro",view:"Ver mi tarjeta",
      hint:"<b>En persona:</b> muestra este QR — los partners lo escanean para confirmar que estás activo.<br><b>Online:</b> introduce tu número de miembro en las cajas de los partners.",
      hintEntry:"Está en tu email de bienvenida y en cada pago bancario (tu referencia).",
@@ -84,7 +84,7 @@ var STR = {
      active:["ACTIVO","Membresía al corriente."],paused:["EN PAUSA","Beneficios suspendidos hasta reanudar el pago."],
      pending:["Activación pendiente","Activo en cuanto llegue tu primer pago."],inactive:["No activo","Esta membresía no está activa."],
      notfound:["No encontrado","Revisa tu número de miembro."],err:["No se pudo verificar","Inténtalo de nuevo en un momento."]},
- de:{num:"Mitgliedsnummer",live:"Live-Prüfung",keep:"Griffbereit halten — installieren",instbtn:"Madrid Live Prime installieren",
+ de:{num:"Mitgliedsnummer",live:"Live-Prüfung",keep:"Griffbereit halten — installieren",instbtn:"Málaga Live Prime installieren",
      enter:"Geben Sie Ihre Mitgliedsnummer ein",view:"Meine Karte ansehen",
      hint:"<b>Persönlich:</b> zeigen Sie diesen QR-Code — Partner scannen ihn, um zu bestätigen, dass Sie aktiv sind.<br><b>Online:</b> geben Sie Ihre Mitgliedsnummer an Partner-Kassen ein.",
      hintEntry:"Sie steht in Ihrer Willkommens-E-Mail und auf jeder Bankzahlung (Ihre Referenz).",
@@ -93,7 +93,7 @@ var STR = {
      active:["AKTIV","Mitgliedschaft in Ordnung."],paused:["PAUSIERT","Vorteile ausgesetzt, bis die Zahlung fortgesetzt wird."],
      pending:["Aktivierung ausstehend","Aktiv, sobald Ihre erste Zahlung eingeht."],inactive:["Nicht aktiv","Diese Mitgliedschaft ist nicht aktiv."],
      notfound:["Nicht gefunden","Überprüfen Sie Ihre Mitgliedsnummer."],err:["Prüfung fehlgeschlagen","Versuchen Sie es gleich erneut."]},
- fr:{num:"Numéro de membre",live:"Vérification en direct",keep:"Gardez-le à portée — installez-le",instbtn:"Installer Madrid Live Prime",
+ fr:{num:"Numéro de membre",live:"Vérification en direct",keep:"Gardez-le à portée — installez-le",instbtn:"Installer Málaga Live Prime",
      enter:"Saisissez votre numéro de membre",view:"Voir ma carte",
      hint:"<b>En personne :</b> montrez ce QR — les partenaires le scannent pour confirmer que vous êtes actif.<br><b>En ligne :</b> saisissez votre numéro de membre aux caisses partenaires.",
      hintEntry:"Il figure dans votre e-mail de bienvenue et sur chaque paiement bancaire (votre référence).",
@@ -102,7 +102,7 @@ var STR = {
      active:["ACTIF","Adhésion en règle."],paused:["EN PAUSE","Avantages suspendus jusqu’à la reprise du paiement."],
      pending:["Activation en attente","Actif dès réception de votre premier paiement."],inactive:["Non actif","Cette adhésion n’est pas active."],
      notfound:["Introuvable","Vérifiez votre numéro de membre."],err:["Échec de la vérification","Réessayez dans un instant."]},
- sv:{num:"Medlemsnummer",live:"Live-kontroll",keep:"Ha den nära — installera den",instbtn:"Installera Madrid Live Prime",
+ sv:{num:"Medlemsnummer",live:"Live-kontroll",keep:"Ha den nära — installera den",instbtn:"Installera Málaga Live Prime",
      enter:"Ange ditt medlemsnummer",view:"Visa mitt kort",
      hint:"<b>På plats:</b> visa denna QR — partner skannar den för att bekräfta att du är aktiv.<br><b>Online:</b> ange ditt medlemsnummer i partnernas kassor.",
      hintEntry:"Det finns i ditt välkomstmejl och på varje bankbetalning (din referens).",
@@ -111,7 +111,7 @@ var STR = {
      active:["AKTIV","Medlemskapet är i ordning."],paused:["PAUSAD","Förmåner pausade tills betalningen återupptas."],
      pending:["Väntar på aktivering","Aktiv när din första betalning kommer in."],inactive:["Inte aktiv","Detta medlemskap är inte aktivt."],
      notfound:["Hittades inte","Kontrollera ditt medlemsnummer."],err:["Kunde inte kontrollera","Försök igen om en stund."]},
- no:{num:"Medlemsnummer",live:"Live-sjekk",keep:"Ha den for hånden — installer den",instbtn:"Installer Madrid Live Prime",
+ no:{num:"Medlemsnummer",live:"Live-sjekk",keep:"Ha den for hånden — installer den",instbtn:"Installer Málaga Live Prime",
      enter:"Skriv inn medlemsnummeret ditt",view:"Vis kortet mitt",
      hint:"<b>På stedet:</b> vis denne QR-koden — partnere skanner den for å bekrefte at du er aktiv.<br><b>På nett:</b> skriv inn medlemsnummeret ditt i partnernes kasser.",
      hintEntry:"Det står i velkomst-e-posten din og på hver bankbetaling (din referanse).",
@@ -120,7 +120,7 @@ var STR = {
      active:["AKTIV","Medlemskapet er i orden."],paused:["SATT PÅ PAUSE","Fordeler suspendert til betalingen gjenopptas."],
      pending:["Venter på aktivering","Aktiv så snart din første betaling kommer inn."],inactive:["Ikke aktiv","Dette medlemskapet er ikke aktivt."],
      notfound:["Ikke funnet","Sjekk medlemsnummeret ditt."],err:["Kunne ikke sjekke","Prøv igjen om et øyeblikk."]},
- da:{num:"Medlemsnummer",live:"Live-tjek",keep:"Hav det ved hånden — installer det",instbtn:"Installer Madrid Live Prime",
+ da:{num:"Medlemsnummer",live:"Live-tjek",keep:"Hav det ved hånden — installer det",instbtn:"Installer Málaga Live Prime",
      enter:"Indtast dit medlemsnummer",view:"Vis mit kort",
      hint:"<b>Personligt:</b> vis denne QR-kode — partnere scanner den for at bekræfte, at du er aktiv.<br><b>Online:</b> indtast dit medlemsnummer ved partnernes kasser.",
      hintEntry:"Det står i din velkomst-e-mail og på hver bankbetaling (din reference).",
@@ -129,7 +129,7 @@ var STR = {
      active:["AKTIV","Medlemskabet er i orden."],paused:["SAT PÅ PAUSE","Fordele suspenderet, indtil betalingen genoptages."],
      pending:["Afventer aktivering","Aktiv, så snart din første betaling kommer ind."],inactive:["Ikke aktiv","Dette medlemskab er ikke aktivt."],
      notfound:["Ikke fundet","Tjek dit medlemsnummer."],err:["Kunne ikke tjekke","Prøv igen om et øjeblik."]},
- fi:{num:"Jäsennumero",live:"Live-tarkistus",keep:"Pidä se käsillä — asenna se",instbtn:"Asenna Madrid Live Prime",
+ fi:{num:"Jäsennumero",live:"Live-tarkistus",keep:"Pidä se käsillä — asenna se",instbtn:"Asenna Málaga Live Prime",
      enter:"Anna jäsennumerosi",view:"Näytä korttini",
      hint:"<b>Paikan päällä:</b> näytä tämä QR-koodi — kumppanit skannaavat sen vahvistaakseen, että olet aktiivinen.<br><b>Verkossa:</b> anna jäsennumerosi kumppaneiden kassoilla.",
      hintEntry:"Se on tervetulosähköpostissasi ja jokaisessa pankkimaksussa (viitteesi).",

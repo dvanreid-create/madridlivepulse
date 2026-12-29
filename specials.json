@@ -1,3 +1,213 @@
 {
- "specials": []
+ "specials": [
+  {
+   "label": "Cine Philharmonic Orchestra",
+   "program": "box office",
+   "aliases": [
+    "Cine Philharmonic"
+   ],
+   "host": "unientradas.es/es/espectaculo/cinema-philharmonic-orchestra/26-27CinePhiOrch",
+   "expires": "2027-01-07"
+  },
+  {
+   "label": "La Oreja de Van Gogh",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-la-oreja-de-van-gogh-starlite-occident-2027-Madrid%2F",
+   "expires": "2027-08-13"
+  },
+  {
+   "label": "La Mejor Música de Cine",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-la-mejor-musica-de-cine-todos-392392KBN35%2F",
+   "expires": "2027-01-17"
+  },
+  {
+   "label": "Ennio Morricone & Nino Rota",
+   "program": "box office",
+   "aliases": [
+    "Morricone & Rota"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-e-morricone-n-rota-todos-387387KBN35%2F",
+   "expires": "2027-01-08"
+  },
+  {
+   "label": "Rodrigo Cuevas - Moonlight Madrid",
+   "program": "box office",
+   "aliases": [
+    "Rodrigo Cuevas"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-rodrigo-cuevas-moonlight-madrid-2027-madrid%2F",
+   "expires": "2027-02-06"
+  },
+  {
+   "label": "La Bella y la Bestia, Tributo Musical",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fen-familia%2Fentradas-la-bella-y-la-bestia-tributo-musical-madrid%2F",
+   "expires": "2027-01-02"
+  },
+  {
+   "label": "El Rey León, Tributo Musical",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fen-familia%2Fentradas-el-rey-leon-tributo-musical-madrid-32580325801796%2F",
+   "expires": "2027-01-03"
+  },
+  {
+   "label": "Cenicienta, Tributo Musical",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fteatro%2Fentradas-cenicienta-tributo-musical-madrid-35426354261796%2F",
+   "expires": "2027-01-04"
+  },
+  {
+   "label": "Pecos",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-pecos-Madrid-2027-08-07%2F",
+   "expires": "2027-08-07"
+  },
+  {
+   "label": "Ultraligera",
+   "program": "box office",
+   "aliases": [],
+   "host": "fever.pxf.io/c/7440720/1928078/16345?prodsku=850786&u=https%3A%2F%2Ffeverup.com%2Fm%2F850786&intsrc=CATF_15532",
+   "expires": "2027-06-26"
+  },
+  {
+   "label": "Melendi",
+   "program": "box office",
+   "aliases": [],
+   "host": "entradas.marenostrumMadrid.es/melendi-marenostrum-Madrid-21-ago-Madrid-madrid-entradas-2027",
+   "expires": "2027-08-21"
+  },
+  {
+   "label": "The Jazz Room Madrid",
+   "program": "Fever",
+   "aliases": [
+    "Tribute to Sinatra & Armstrong"
+   ],
+   "host": "fever.pxf.io/c/7440720/1928078/16345?prodsku=631372&u=https%3A%2F%2Ffeverup.com%2Fm%2F631372&intsrc=CATF_15532",
+   "expires": "2027-02-20"
+  },
+  {
+   "label": "The Jazz Room New Orleans",
+   "program": "Fever",
+   "aliases": [
+    "A Journey to the Heart of New Orleans"
+   ],
+   "host": "fever.pxf.io/c/7440720/1928078/16345?prodsku=611306&u=https%3A%2F%2Ffeverup.com%2Fm%2F611306&intsrc=CATF_15532",
+   "expires": "2027-01-23"
+  },
+  {
+   "label": "Camilo",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-camilo-starlite-occident-2027-Madrid%2F",
+   "expires": "2027-07-01"
+  },
+  {
+   "label": "Pablo Alborán",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-pablo-alboran-starlite-occident-2027-Madrid%2F",
+   "expires": "2027-07-02"
+  },
+  {
+   "label": "Los Delinqüentes",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-los-delinquentes-starlite-occident-2027-Madrid%2F",
+   "expires": "2027-07-30"
+  },
+  {
+   "label": "Dani Martín",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-dani-martin-madrid%2F",
+   "expires": "2027-06-19"
+  },
+  {
+   "label": "Rancapino Chico - Flamenco en el Soho",
+   "program": "box office",
+   "aliases": [
+    "Rancapino Chico"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-rancapino-recital-flamenco-madrid-62095620953087%2F",
+   "expires": "2027-01-08"
+  },
+  {
+   "label": "Farru - Flamenco en el Soho",
+   "program": "box office",
+   "aliases": [
+    "Farru"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-farru-con-duquende-natural-madrid-62058620583087%2F",
+   "expires": "2027-01-09"
+  },
+  {
+   "label": "Te Atrevo - Flamenco en el Soho",
+   "program": "box office",
+   "aliases": [
+    "Te Atrevo"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-te-atrevo-agueda-saavedra-juan-tomas-de-la-molia-madrid-62055620553087%2F",
+   "expires": "2027-02-04"
+  },
+  {
+   "label": "Pedro el Granaíno - Flamenco en el Soho",
+   "program": "box office",
+   "aliases": [
+    "Pedro el Granaíno"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-pedro-el-granaino-pan-de-oro-madrid-62060620603087%2F",
+   "expires": "2027-03-18"
+  },
+  {
+   "label": "Daniel Casares - Flamenco en el Soho",
+   "program": "box office",
+   "aliases": [
+    "Daniel Casares"
+   ],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-daniel-casares-madrid-62036620363087%2F",
+   "expires": "2027-03-19"
+  },
+  {
+   "label": "Alice Cooper",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-alice-cooper-starlite-occident-2027-Madrid%2F",
+   "expires": "2027-07-08"
+  },
+  {
+   "label": "Lucho RK",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-lucho-rk-starlite-occident-2027-Madrid%2F",
+   "expires": "2027-08-05"
+  },
+  {
+   "label": "Los Secretos",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-los-secretos-starlite-occident-2027-Madrid%2F",
+   "expires": "2027-08-10"
+  },
+  {
+   "label": "David Bisbal",
+   "program": "box office",
+   "aliases": [],
+   "host": "awin1.com/cread.php?awinmid=13034&awinaffid=2958081&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fconciertos%2Fentradas-david-bisbal-Madrid-DAVIDBISBAL2027DAVIDBISBAL2027MARE%2F",
+   "expires": "2027-07-22"
+  },
+  {
+   "label": "André Rieu",
+   "program": "box office",
+   "aliases": [],
+   "host": "ticketmaster.evyy.net/c/7440720/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.es%2Fevent%2Fandre-rieu-entradas%2F811553694",
+   "expires": "2028-01-18"
+  }
+ ]
 }
