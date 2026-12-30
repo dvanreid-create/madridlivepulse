@@ -325,7 +325,7 @@
     "da": "søn 3 jan · Círculo de Bellas Artes · Madrid",
     "fi": "su 3 tammik. · Círculo de Bellas Artes · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=826471&u=https%3A%2F%2Ffeverup.com%2Fm%2F826471&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F826471",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -365,7 +365,7 @@
     "da": "søn 3 jan · Four Seasons Hotel Madrid · Madrid",
     "fi": "su 3 tammik. · Four Seasons Hotel Madrid · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=118384&u=https%3A%2F%2Ffeverup.com%2Fm%2F118384&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F118384",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -405,7 +405,7 @@
     "da": "søn 3 jan · Wellington Hotel · Madrid",
     "fi": "su 3 tammik. · Wellington Hotel · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=818962&u=https%3A%2F%2Ffeverup.com%2Fm%2F818962&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F818962",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -419,7 +419,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-6f010d040ec029b1.jpg",
+   "photo": "/assets/tiles/ext-7d18f5a65e425243.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -445,7 +445,7 @@
     "da": "søn 3 jan · Wellington Hotel · Madrid",
     "fi": "su 3 tammik. · Wellington Hotel · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=779304&u=https%3A%2F%2Ffeverup.com%2Fm%2F779304&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F779304",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -459,7 +459,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-fd0d6c42b28bffea.jpg",
+   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -485,7 +485,247 @@
     "da": "søn 3 jan · Four Seasons Hotel Madrid · Madrid",
     "fi": "su 3 tammik. · Four Seasons Hotel Madrid · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=585677&u=https%3A%2F%2Ffeverup.com%2Fm%2F585677&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F585677",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Coldplay & Imagine Dragons (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-01-08",
+   "sub": {
+    "en": "Fri 8 Jan · Círculo de Bellas Artes · Madrid",
+    "es": "Vie 8 ene · Círculo de Bellas Artes · Madrid",
+    "de": "Fr 8 Jan · Círculo de Bellas Artes · Madrid",
+    "fr": "ven. 8 janv. · Círculo de Bellas Artes · Madrid",
+    "sv": "fre 8 jan · Círculo de Bellas Artes · Madrid",
+    "no": "fre 8 jan · Círculo de Bellas Artes · Madrid",
+    "da": "fre 8 jan · Círculo de Bellas Artes · Madrid",
+    "fi": "pe 8 tammik. · Círculo de Bellas Artes · Madrid"
+   },
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F160548",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Ariana Grande (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-01-08",
+   "sub": {
+    "en": "Fri 8 Jan · Ateneo de Madrid · Madrid",
+    "es": "Vie 8 ene · Ateneo de Madrid · Madrid",
+    "de": "Fr 8 Jan · Ateneo de Madrid · Madrid",
+    "fr": "ven. 8 janv. · Ateneo de Madrid · Madrid",
+    "sv": "fre 8 jan · Ateneo de Madrid · Madrid",
+    "no": "fre 8 jan · Ateneo de Madrid · Madrid",
+    "da": "fre 8 jan · Ateneo de Madrid · Madrid",
+    "fi": "pe 8 tammik. · Ateneo de Madrid · Madrid"
+   },
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F694167",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Phil Collins (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-01-08",
+   "sub": {
+    "en": "Fri 8 Jan · Convento de San Bernardo · Madrid",
+    "es": "Vie 8 ene · Convento de San Bernardo · Madrid",
+    "de": "Fr 8 Jan · Convento de San Bernardo · Madrid",
+    "fr": "ven. 8 janv. · Convento de San Bernardo · Madrid",
+    "sv": "fre 8 jan · Convento de San Bernardo · Madrid",
+    "no": "fre 8 jan · Convento de San Bernardo · Madrid",
+    "da": "fre 8 jan · Convento de San Bernardo · Madrid",
+    "fi": "pe 8 tammik. · Convento de San Bernardo · Madrid"
+   },
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F709407",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-4cfa2731fa4936a0.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Lo Mejor de los 80 (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-01-08",
+   "sub": {
+    "en": "Fri 8 Jan · Ateneo de Madrid · Madrid",
+    "es": "Vie 8 ene · Ateneo de Madrid · Madrid",
+    "de": "Fr 8 Jan · Ateneo de Madrid · Madrid",
+    "fr": "ven. 8 janv. · Ateneo de Madrid · Madrid",
+    "sv": "fre 8 jan · Ateneo de Madrid · Madrid",
+    "no": "fre 8 jan · Ateneo de Madrid · Madrid",
+    "da": "fre 8 jan · Ateneo de Madrid · Madrid",
+    "fi": "pe 8 tammik. · Ateneo de Madrid · Madrid"
+   },
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F641305",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-a51c81e7cdd1415d.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Lo Mejor de Ludovico Einaudi (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-01-08",
+   "sub": {
+    "en": "Fri 8 Jan · Convento de San Bernardo · Madrid",
+    "es": "Vie 8 ene · Convento de San Bernardo · Madrid",
+    "de": "Fr 8 Jan · Convento de San Bernardo · Madrid",
+    "fr": "ven. 8 janv. · Convento de San Bernardo · Madrid",
+    "sv": "fre 8 jan · Convento de San Bernardo · Madrid",
+    "no": "fre 8 jan · Convento de San Bernardo · Madrid",
+    "da": "fre 8 jan · Convento de San Bernardo · Madrid",
+    "fi": "pe 8 tammik. · Convento de San Bernardo · Madrid"
+   },
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F709408",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Las Cuatro Estaciones de Vivaldi (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-01-09",
+   "sub": {
+    "en": "Sat 9 Jan · Palacio de los Duques de Santoña · Madrid",
+    "es": "Sáb 9 ene · Palacio de los Duques de Santoña · Madrid",
+    "de": "Sa 9 Jan · Palacio de los Duques de Santoña · Madrid",
+    "fr": "sam. 9 janv. · Palacio de los Duques de Santoña · Madrid",
+    "sv": "lör 9 jan · Palacio de los Duques de Santoña · Madrid",
+    "no": "lør 9 jan · Palacio de los Duques de Santoña · Madrid",
+    "da": "lør 9 jan · Palacio de los Duques de Santoña · Madrid",
+    "fi": "la 9 tammik. · Palacio de los Duques de Santoña · Madrid"
+   },
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F835746",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -514,98 +754,18 @@
    },
    "head": "Coldplay & Imagine Dragons (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-08",
-   "sub": {
-    "en": "Fri 8 Jan · Círculo de Bellas Artes · Madrid",
-    "es": "Vie 8 ene · Círculo de Bellas Artes · Madrid",
-    "de": "Fr 8 Jan · Círculo de Bellas Artes · Madrid",
-    "fr": "ven. 8 janv. · Círculo de Bellas Artes · Madrid",
-    "sv": "fre 8 jan · Círculo de Bellas Artes · Madrid",
-    "no": "fre 8 jan · Círculo de Bellas Artes · Madrid",
-    "da": "fre 8 jan · Círculo de Bellas Artes · Madrid",
-    "fi": "pe 8 tammik. · Círculo de Bellas Artes · Madrid"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=160548&u=https%3A%2F%2Ffeverup.com%2Fm%2F160548&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-39b5b069bad3c873.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "La Movida Madrileña (Candlelight)",
-   "headBottom": true,
-   "expires": "2027-01-08",
-   "sub": {
-    "en": "Fri 8 Jan · Círculo de Bellas Artes · Madrid",
-    "es": "Vie 8 ene · Círculo de Bellas Artes · Madrid",
-    "de": "Fr 8 Jan · Círculo de Bellas Artes · Madrid",
-    "fr": "ven. 8 janv. · Círculo de Bellas Artes · Madrid",
-    "sv": "fre 8 jan · Círculo de Bellas Artes · Madrid",
-    "no": "fre 8 jan · Círculo de Bellas Artes · Madrid",
-    "da": "fre 8 jan · Círculo de Bellas Artes · Madrid",
-    "fi": "pe 8 tammik. · Círculo de Bellas Artes · Madrid"
-   },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=635999&u=https%3A%2F%2Ffeverup.com%2Fm%2F635999&intsrc=CATF_15532",
-   "cta": {
-    "en": "Get tickets →",
-    "es": "Entradas →",
-    "de": "Tickets →",
-    "fr": "Billets →",
-    "sv": "Biljetter →",
-    "no": "Billetter →",
-    "da": "Billetter →",
-    "fi": "Liput →"
-   },
-   "credit": null
-  },
-  {
-   "photo": "/assets/tiles/ext-fd0d6c42b28bffea.jpg",
-   "tint": "rgba(8,10,16,.34)",
-   "pos": "50% 30%",
-   "ribbon": {
-    "en": "Candlelight event",
-    "es": "Concierto Candlelight",
-    "de": "Candlelight-Konzert",
-    "fr": "Concert Candlelight",
-    "sv": "Candlelight-konsert",
-    "no": "Candlelight-konsert",
-    "da": "Candlelight-koncert",
-    "fi": "Candlelight-konsertti"
-   },
-   "head": "La Ley Innata (Candlelight)",
-   "headBottom": true,
    "expires": "2027-01-09",
    "sub": {
-    "en": "Sat 9 Jan · Four Seasons Hotel Madrid · Madrid",
-    "es": "Sáb 9 ene · Four Seasons Hotel Madrid · Madrid",
-    "de": "Sa 9 Jan · Four Seasons Hotel Madrid · Madrid",
-    "fr": "sam. 9 janv. · Four Seasons Hotel Madrid · Madrid",
-    "sv": "lör 9 jan · Four Seasons Hotel Madrid · Madrid",
-    "no": "lør 9 jan · Four Seasons Hotel Madrid · Madrid",
-    "da": "lør 9 jan · Four Seasons Hotel Madrid · Madrid",
-    "fi": "la 9 tammik. · Four Seasons Hotel Madrid · Madrid"
+    "en": "Sat 9 Jan · Exe Victoria Palace · Madrid",
+    "es": "Sáb 9 ene · Exe Victoria Palace · Madrid",
+    "de": "Sa 9 Jan · Exe Victoria Palace · Madrid",
+    "fr": "sam. 9 janv. · Exe Victoria Palace · Madrid",
+    "sv": "lör 9 jan · Exe Victoria Palace · Madrid",
+    "no": "lør 9 jan · Exe Victoria Palace · Madrid",
+    "da": "lør 9 jan · Exe Victoria Palace · Madrid",
+    "fi": "la 9 tammik. · Exe Victoria Palace · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=585677&u=https%3A%2F%2Ffeverup.com%2Fm%2F585677&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F266279",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -632,20 +792,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Phil Collins (Candlelight)",
+   "head": "Queen & ABBA (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-09",
+   "expires": "2027-01-15",
    "sub": {
-    "en": "Sat 9 Jan · Ateneo de Madrid · Madrid",
-    "es": "Sáb 9 ene · Ateneo de Madrid · Madrid",
-    "de": "Sa 9 Jan · Ateneo de Madrid · Madrid",
-    "fr": "sam. 9 janv. · Ateneo de Madrid · Madrid",
-    "sv": "lör 9 jan · Ateneo de Madrid · Madrid",
-    "no": "lør 9 jan · Ateneo de Madrid · Madrid",
-    "da": "lør 9 jan · Ateneo de Madrid · Madrid",
-    "fi": "la 9 tammik. · Ateneo de Madrid · Madrid"
+    "en": "Fri 15 Jan · Círculo de Bellas Artes · Madrid",
+    "es": "Vie 15 ene · Círculo de Bellas Artes · Madrid",
+    "de": "Fr 15 Jan · Círculo de Bellas Artes · Madrid",
+    "fr": "ven. 15 janv. · Círculo de Bellas Artes · Madrid",
+    "sv": "fre 15 jan · Círculo de Bellas Artes · Madrid",
+    "no": "fre 15 jan · Círculo de Bellas Artes · Madrid",
+    "da": "fre 15 jan · Círculo de Bellas Artes · Madrid",
+    "fi": "pe 15 tammik. · Círculo de Bellas Artes · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=651700&u=https%3A%2F%2Ffeverup.com%2Fm%2F651700&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F183038",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -659,7 +819,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-5dbfa33da7e00c7d.jpg",
+   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -672,20 +832,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Coldplay & Imagine Dragons (Candlelight)",
+   "head": "Tributo a Hans Zimmer (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-09",
+   "expires": "2027-01-15",
    "sub": {
-    "en": "Sat 9 Jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "es": "Sáb 9 ene · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "de": "Sa 9 Jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "fr": "sam. 9 janv. · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "sv": "lör 9 jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "no": "lør 9 jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "da": "lør 9 jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "fi": "la 9 tammik. · Exe Victoria Palace · San Lorenzo de El Escorial"
+    "en": "Fri 15 Jan · Círculo de Bellas Artes · Madrid",
+    "es": "Vie 15 ene · Círculo de Bellas Artes · Madrid",
+    "de": "Fr 15 Jan · Círculo de Bellas Artes · Madrid",
+    "fr": "ven. 15 janv. · Círculo de Bellas Artes · Madrid",
+    "sv": "fre 15 jan · Círculo de Bellas Artes · Madrid",
+    "no": "fre 15 jan · Círculo de Bellas Artes · Madrid",
+    "da": "fre 15 jan · Círculo de Bellas Artes · Madrid",
+    "fi": "pe 15 tammik. · Círculo de Bellas Artes · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=266279&u=https%3A%2F%2Ffeverup.com%2Fm%2F266279&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F112052",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -699,7 +859,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
+   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -712,20 +872,60 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Michael Jackson (Candlelight)",
+   "head": "Las Cuatro Estaciones de Vivaldi (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-09",
+   "expires": "2027-01-21",
    "sub": {
-    "en": "Sat 9 Jan · Four Seasons Hotel Madrid · Madrid",
-    "es": "Sáb 9 ene · Four Seasons Hotel Madrid · Madrid",
-    "de": "Sa 9 Jan · Four Seasons Hotel Madrid · Madrid",
-    "fr": "sam. 9 janv. · Four Seasons Hotel Madrid · Madrid",
-    "sv": "lör 9 jan · Four Seasons Hotel Madrid · Madrid",
-    "no": "lør 9 jan · Four Seasons Hotel Madrid · Madrid",
-    "da": "lør 9 jan · Four Seasons Hotel Madrid · Madrid",
-    "fi": "la 9 tammik. · Four Seasons Hotel Madrid · Madrid"
+    "en": "Thu 21 Jan · Basílica Pontificia de San Miguel · Madrid",
+    "es": "Jue 21 ene · Basílica Pontificia de San Miguel · Madrid",
+    "de": "Do 21 Jan · Basílica Pontificia de San Miguel · Madrid",
+    "fr": "jeu. 21 janv. · Basílica Pontificia de San Miguel · Madrid",
+    "sv": "tor 21 jan · Basílica Pontificia de San Miguel · Madrid",
+    "no": "tor 21 jan · Basílica Pontificia de San Miguel · Madrid",
+    "da": "tor 21 jan · Basílica Pontificia de San Miguel · Madrid",
+    "fi": "to 21 tammik. · Basílica Pontificia de San Miguel · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=694166&u=https%3A%2F%2Ffeverup.com%2Fm%2F694166&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F367608",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Las Cuatro Estaciones de Vivaldi (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-01-22",
+   "sub": {
+    "en": "Fri 22 Jan · Convento de San Bernardo · Madrid",
+    "es": "Vie 22 ene · Convento de San Bernardo · Madrid",
+    "de": "Fr 22 Jan · Convento de San Bernardo · Madrid",
+    "fr": "ven. 22 janv. · Convento de San Bernardo · Madrid",
+    "sv": "fre 22 jan · Convento de San Bernardo · Madrid",
+    "no": "fre 22 jan · Convento de San Bernardo · Madrid",
+    "da": "fre 22 jan · Convento de San Bernardo · Madrid",
+    "fi": "pe 22 tammik. · Convento de San Bernardo · Madrid"
+   },
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F576310",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -752,20 +952,60 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Queen vs. ABBA (Candlelight)",
+   "head": "De Bach a Los Beatles (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-09",
+   "expires": "2027-01-22",
    "sub": {
-    "en": "Sat 9 Jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "es": "Sáb 9 ene · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "de": "Sa 9 Jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "fr": "sam. 9 janv. · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "sv": "lör 9 jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "no": "lør 9 jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "da": "lør 9 jan · Exe Victoria Palace · San Lorenzo de El Escorial",
-    "fi": "la 9 tammik. · Exe Victoria Palace · San Lorenzo de El Escorial"
+    "en": "Fri 22 Jan · Convento de San Bernardo · Madrid",
+    "es": "Vie 22 ene · Convento de San Bernardo · Madrid",
+    "de": "Fr 22 Jan · Convento de San Bernardo · Madrid",
+    "fr": "ven. 22 janv. · Convento de San Bernardo · Madrid",
+    "sv": "fre 22 jan · Convento de San Bernardo · Madrid",
+    "no": "fre 22 jan · Convento de San Bernardo · Madrid",
+    "da": "fre 22 jan · Convento de San Bernardo · Madrid",
+    "fi": "pe 22 tammik. · Convento de San Bernardo · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=266280&u=https%3A%2F%2Ffeverup.com%2Fm%2F266280&intsrc=CATF_15532",
+   "url": "https://conciertos.club/madrid",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-cbc223ae4c4ac81e.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Tributo a Michael Jackson (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-01-23",
+   "sub": {
+    "en": "Sat 23 Jan · Four Seasons Hotel Madrid · Madrid",
+    "es": "Sáb 23 ene · Four Seasons Hotel Madrid · Madrid",
+    "de": "Sa 23 Jan · Four Seasons Hotel Madrid · Madrid",
+    "fr": "sam. 23 janv. · Four Seasons Hotel Madrid · Madrid",
+    "sv": "lör 23 jan · Four Seasons Hotel Madrid · Madrid",
+    "no": "lør 23 jan · Four Seasons Hotel Madrid · Madrid",
+    "da": "lør 23 jan · Four Seasons Hotel Madrid · Madrid",
+    "fi": "la 23 tammik. · Four Seasons Hotel Madrid · Madrid"
+   },
+   "url": "https://conciertos.club/madrid",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -794,18 +1034,18 @@
    },
    "head": "Tributo a Queen & The Beatles (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-10",
+   "expires": "2027-01-23",
    "sub": {
-    "en": "Sun 10 Jan · Wellington Hotel · Madrid",
-    "es": "Dom 10 ene · Wellington Hotel · Madrid",
-    "de": "So 10 Jan · Wellington Hotel · Madrid",
-    "fr": "dim. 10 janv. · Wellington Hotel · Madrid",
-    "sv": "sön 10 jan · Wellington Hotel · Madrid",
-    "no": "søn 10 jan · Wellington Hotel · Madrid",
-    "da": "søn 10 jan · Wellington Hotel · Madrid",
-    "fi": "su 10 tammik. · Wellington Hotel · Madrid"
+    "en": "Sat 23 Jan · Círculo de Bellas Artes · Madrid",
+    "es": "Sáb 23 ene · Círculo de Bellas Artes · Madrid",
+    "de": "Sa 23 Jan · Círculo de Bellas Artes · Madrid",
+    "fr": "sam. 23 janv. · Círculo de Bellas Artes · Madrid",
+    "sv": "lör 23 jan · Círculo de Bellas Artes · Madrid",
+    "no": "lør 23 jan · Círculo de Bellas Artes · Madrid",
+    "da": "lør 23 jan · Círculo de Bellas Artes · Madrid",
+    "fi": "la 23 tammik. · Círculo de Bellas Artes · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=261286&u=https%3A%2F%2Ffeverup.com%2Fm%2F261286&intsrc=CATF_15532",
+   "url": "https://conciertos.club/madrid",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -819,7 +1059,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-0d2caa7504370a4d.jpg",
+   "photo": "/assets/tiles/ext-f8a96e4bdd82a58e.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -832,20 +1072,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Coldplay (Candlelight)",
+   "head": "Tributo a Hans Zimmer (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-10",
+   "expires": "2027-02-05",
    "sub": {
-    "en": "Sun 10 Jan · Four Seasons Hotel Madrid · Madrid",
-    "es": "Dom 10 ene · Four Seasons Hotel Madrid · Madrid",
-    "de": "So 10 Jan · Four Seasons Hotel Madrid · Madrid",
-    "fr": "dim. 10 janv. · Four Seasons Hotel Madrid · Madrid",
-    "sv": "sön 10 jan · Four Seasons Hotel Madrid · Madrid",
-    "no": "søn 10 jan · Four Seasons Hotel Madrid · Madrid",
-    "da": "søn 10 jan · Four Seasons Hotel Madrid · Madrid",
-    "fi": "su 10 tammik. · Four Seasons Hotel Madrid · Madrid"
+    "en": "Fri 5 Feb · Palacio de los Duques de Santoña · Madrid",
+    "es": "Vie 5 feb · Palacio de los Duques de Santoña · Madrid",
+    "de": "Fr 5 Feb · Palacio de los Duques de Santoña · Madrid",
+    "fr": "ven. 5 févr. · Palacio de los Duques de Santoña · Madrid",
+    "sv": "fre 5 feb · Palacio de los Duques de Santoña · Madrid",
+    "no": "fre 5 feb · Palacio de los Duques de Santoña · Madrid",
+    "da": "fre 5 feb · Palacio de los Duques de Santoña · Madrid",
+    "fi": "pe 5 helmik. · Palacio de los Duques de Santoña · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=115425&u=https%3A%2F%2Ffeverup.com%2Fm%2F115425&intsrc=CATF_15532",
+   "url": "https://conciertos.club/madrid",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -859,7 +1099,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-3cb14f236d8fce27.jpg",
+   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -872,20 +1112,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Fleetwood Mac (Candlelight)",
+   "head": "Las Cuatro Estaciones de Vivaldi (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-10",
+   "expires": "2027-02-05",
    "sub": {
-    "en": "Sun 10 Jan · Four Seasons Hotel Madrid · Madrid",
-    "es": "Dom 10 ene · Four Seasons Hotel Madrid · Madrid",
-    "de": "So 10 Jan · Four Seasons Hotel Madrid · Madrid",
-    "fr": "dim. 10 janv. · Four Seasons Hotel Madrid · Madrid",
-    "sv": "sön 10 jan · Four Seasons Hotel Madrid · Madrid",
-    "no": "søn 10 jan · Four Seasons Hotel Madrid · Madrid",
-    "da": "søn 10 jan · Four Seasons Hotel Madrid · Madrid",
-    "fi": "su 10 tammik. · Four Seasons Hotel Madrid · Madrid"
+    "en": "Fri 5 Feb · Palacio de los Duques de Santoña · Madrid",
+    "es": "Vie 5 feb · Palacio de los Duques de Santoña · Madrid",
+    "de": "Fr 5 Feb · Palacio de los Duques de Santoña · Madrid",
+    "fr": "ven. 5 févr. · Palacio de los Duques de Santoña · Madrid",
+    "sv": "fre 5 feb · Palacio de los Duques de Santoña · Madrid",
+    "no": "fre 5 feb · Palacio de los Duques de Santoña · Madrid",
+    "da": "fre 5 feb · Palacio de los Duques de Santoña · Madrid",
+    "fi": "pe 5 helmik. · Palacio de los Duques de Santoña · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=641358&u=https%3A%2F%2Ffeverup.com%2Fm%2F641358&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F835746",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -899,7 +1139,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-d9714c8771fd9516.jpg",
+   "photo": "/assets/tiles/ext-54d70da380f438ba.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -912,20 +1152,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Tributo a Abba (Candlelight)",
+   "head": "Lo Mejor de los 80 (Candlelight)",
    "headBottom": true,
-   "expires": "2027-01-10",
+   "expires": "2027-02-06",
    "sub": {
-    "en": "Sun 10 Jan · Ateneo de Madrid · Madrid",
-    "es": "Dom 10 ene · Ateneo de Madrid · Madrid",
-    "de": "So 10 Jan · Ateneo de Madrid · Madrid",
-    "fr": "dim. 10 janv. · Ateneo de Madrid · Madrid",
-    "sv": "sön 10 jan · Ateneo de Madrid · Madrid",
-    "no": "søn 10 jan · Ateneo de Madrid · Madrid",
-    "da": "søn 10 jan · Ateneo de Madrid · Madrid",
-    "fi": "su 10 tammik. · Ateneo de Madrid · Madrid"
+    "en": "Sat 6 Feb · Palacio de los Duques de Santoña · Madrid",
+    "es": "Sáb 6 feb · Palacio de los Duques de Santoña · Madrid",
+    "de": "Sa 6 Feb · Palacio de los Duques de Santoña · Madrid",
+    "fr": "sam. 6 févr. · Palacio de los Duques de Santoña · Madrid",
+    "sv": "lör 6 feb · Palacio de los Duques de Santoña · Madrid",
+    "no": "lør 6 feb · Palacio de los Duques de Santoña · Madrid",
+    "da": "lør 6 feb · Palacio de los Duques de Santoña · Madrid",
+    "fi": "la 6 helmik. · Palacio de los Duques de Santoña · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=139030&u=https%3A%2F%2Ffeverup.com%2Fm%2F139030&intsrc=CATF_15532",
+   "url": "https://conciertos.club/madrid",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -939,7 +1179,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-6c52a03bb225598b.jpg",
+   "photo": "/assets/tiles/ext-25f6b765a42ee4d9.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -952,20 +1192,20 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Peaky Blinders (Candlelight)",
+   "head": "Clásicos Románticos de San Valentín…",
    "headBottom": true,
-   "expires": "2027-01-10",
+   "expires": "2027-02-13",
    "sub": {
-    "en": "Sun 10 Jan · Wellington Hotel · Madrid",
-    "es": "Dom 10 ene · Wellington Hotel · Madrid",
-    "de": "So 10 Jan · Wellington Hotel · Madrid",
-    "fr": "dim. 10 janv. · Wellington Hotel · Madrid",
-    "sv": "sön 10 jan · Wellington Hotel · Madrid",
-    "no": "søn 10 jan · Wellington Hotel · Madrid",
-    "da": "søn 10 jan · Wellington Hotel · Madrid",
-    "fi": "su 10 tammik. · Wellington Hotel · Madrid"
+    "en": "Sat 13 Feb · Basílica Pontificia de San Miguel · Madrid",
+    "es": "Sáb 13 feb · Basílica Pontificia de San Miguel · Madrid",
+    "de": "Sa 13 Feb · Basílica Pontificia de San Miguel · Madrid",
+    "fr": "sam. 13 févr. · Basílica Pontificia de San Miguel · Madrid",
+    "sv": "lör 13 feb · Basílica Pontificia de San Miguel · Madrid",
+    "no": "lør 13 feb · Basílica Pontificia de San Miguel · Madrid",
+    "da": "lør 13 feb · Basílica Pontificia de San Miguel · Madrid",
+    "fi": "la 13 helmik. · Basílica Pontificia de San Miguel · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=842600&u=https%3A%2F%2Ffeverup.com%2Fm%2F842600&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F520294",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
@@ -979,7 +1219,7 @@
    "credit": null
   },
   {
-   "photo": "/assets/tiles/ext-e9335fe5961d4382.jpg",
+   "photo": "/assets/tiles/ext-0ce58bfefe254661.jpg",
    "tint": "rgba(8,10,16,.34)",
    "pos": "50% 30%",
    "ribbon": {
@@ -992,20 +1232,60 @@
     "da": "Candlelight-koncert",
     "fi": "Candlelight-konsertti"
    },
-   "head": "Coldplay vs Ed Sheeran (Candlelight)",
+   "head": "Canciones de Amor Atemporales de Películas…",
    "headBottom": true,
-   "expires": "2027-01-10",
+   "expires": "2027-02-14",
    "sub": {
-    "en": "Sun 10 Jan · Ateneo de Madrid · Madrid",
-    "es": "Dom 10 ene · Ateneo de Madrid · Madrid",
-    "de": "So 10 Jan · Ateneo de Madrid · Madrid",
-    "fr": "dim. 10 janv. · Ateneo de Madrid · Madrid",
-    "sv": "sön 10 jan · Ateneo de Madrid · Madrid",
-    "no": "søn 10 jan · Ateneo de Madrid · Madrid",
-    "da": "søn 10 jan · Ateneo de Madrid · Madrid",
-    "fi": "su 10 tammik. · Ateneo de Madrid · Madrid"
+    "en": "Sun 14 Feb · Wellington Hotel · Madrid",
+    "es": "Dom 14 feb · Wellington Hotel · Madrid",
+    "de": "So 14 Feb · Wellington Hotel · Madrid",
+    "fr": "dim. 14 févr. · Wellington Hotel · Madrid",
+    "sv": "sön 14 feb · Wellington Hotel · Madrid",
+    "no": "søn 14 feb · Wellington Hotel · Madrid",
+    "da": "søn 14 feb · Wellington Hotel · Madrid",
+    "fi": "su 14 helmik. · Wellington Hotel · Madrid"
    },
-   "url": "https://fever.pxf.io/c/7440720/1928078/16345?prodsku=533045&u=https%3A%2F%2Ffeverup.com%2Fm%2F533045&intsrc=CATF_15532",
+   "url": "https://fever.pxf.io/c/3875474/1928078/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F818960",
+   "cta": {
+    "en": "Get tickets →",
+    "es": "Entradas →",
+    "de": "Tickets →",
+    "fr": "Billets →",
+    "sv": "Biljetter →",
+    "no": "Billetter →",
+    "da": "Billetter →",
+    "fi": "Liput →"
+   },
+   "credit": null
+  },
+  {
+   "photo": "/assets/tiles/ext-08fd74879285eff3.jpg",
+   "tint": "rgba(8,10,16,.34)",
+   "pos": "50% 30%",
+   "ribbon": {
+    "en": "Candlelight event",
+    "es": "Concierto Candlelight",
+    "de": "Candlelight-Konzert",
+    "fr": "Concert Candlelight",
+    "sv": "Candlelight-konsert",
+    "no": "Candlelight-konsert",
+    "da": "Candlelight-koncert",
+    "fi": "Candlelight-konsertti"
+   },
+   "head": "Las Cuatro Estaciones de Vivaldi (Candlelight)",
+   "headBottom": true,
+   "expires": "2027-02-27",
+   "sub": {
+    "en": "Sat 27 Feb · Basílica Pontificia de San Miguel · Madrid",
+    "es": "Sáb 27 feb · Basílica Pontificia de San Miguel · Madrid",
+    "de": "Sa 27 Feb · Basílica Pontificia de San Miguel · Madrid",
+    "fr": "sam. 27 févr. · Basílica Pontificia de San Miguel · Madrid",
+    "sv": "lör 27 feb · Basílica Pontificia de San Miguel · Madrid",
+    "no": "lør 27 feb · Basílica Pontificia de San Miguel · Madrid",
+    "da": "lør 27 feb · Basílica Pontificia de San Miguel · Madrid",
+    "fi": "la 27 helmik. · Basílica Pontificia de San Miguel · Madrid"
+   },
+   "url": "https://fever.pxf.io/c/3875474/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F367608",
    "cta": {
     "en": "Get tickets →",
     "es": "Entradas →",
