@@ -1,7 +1,7 @@
 {
  "ads": [
   {
-   "logo": "https://zzpub.es/wp-content/uploads/2023/12/logo-zzpub-madrid.png",
+   "logo": "/assets/tiles/ext-0b8921299b981691.png",
    "bg": "radial-gradient(120% 90% at 50% 30%,#241a12,#0c0907)",
    "ghost": true,
    "name": "ZZ PUB",
@@ -18,14 +18,14 @@
     "fi": "Esillä · ilmainen"
    },
    "sub": {
-    "en": "Live rock · central Madrid since 1991",
-    "es": "Rock en directo · Madrid centro desde 1991",
-    "de": "Live-Rock · Madrid-Zentrum seit 1991",
-    "fr": "Rock live · centre de Madrid depuis 1991",
-    "sv": "Livrock · centrala Madrid sedan 1991",
-    "no": "Live rock · sentrale Madrid siden 1991",
-    "da": "Live rock · det centrale Madrid siden 1991",
-    "fi": "Liverock · Madridn keskusta vuodesta 1991"
+    "en": "Live rock · central Málaga since 1991",
+    "es": "Rock en directo · Málaga centro desde 1991",
+    "de": "Live-Rock · Málaga-Zentrum seit 1991",
+    "fr": "Rock live · centre de Málaga depuis 1991",
+    "sv": "Livrock · centrala Málaga sedan 1991",
+    "no": "Live rock · sentrale Málaga siden 1991",
+    "da": "Live rock · det centrale Málaga siden 1991",
+    "fi": "Liverock · Málagan keskusta vuodesta 1991"
    },
    "cta": {
     "en": "Tonight's gigs →",
@@ -56,14 +56,14 @@
     "fi": "Esittelyssä: jazzklubi"
    },
    "sub": {
-    "en": "Live jazz · Madrid",
-    "es": "Jazz en directo · Madrid",
-    "de": "Live-Jazz · Madrid",
-    "fr": "Jazz live · Madrid",
-    "sv": "Livejazz · Madrid",
-    "no": "Livejazz · Madrid",
-    "da": "Livejazz · Madrid",
-    "fi": "Livejazzia · Madrid"
+    "en": "Live jazz · Torremolinos",
+    "es": "Jazz en directo · Torremolinos",
+    "de": "Live-Jazz · Torremolinos",
+    "fr": "Jazz live · Torremolinos",
+    "sv": "Livejazz · Torremolinos",
+    "no": "Livejazz · Torremolinos",
+    "da": "Livejazz · Torremolinos",
+    "fi": "Livejazzia · Torremolinos"
    },
    "cta": {
     "en": "Visit →",
@@ -94,7 +94,7 @@
     "fi": "Esittelyssä: Beach Club"
    },
    "sub": {
-    "en": "Madrid · Puerto Banús"
+    "en": "Marbella · Puerto Banús"
    },
    "cta": {
     "en": "Visit →",
@@ -112,7 +112,7 @@
    "bg": "linear-gradient(160deg,#fbf6ee,#efe3d2)",
    "light": true,
    "name": "El Tintero",
-   "url": "https://eltinteromadrid.com/carta/",
+   "url": "https://eltinteromalaga.com/carta/",
    "expires": "2026-07-19",
    "ribbon": {
     "en": "Featured restaurant",
@@ -125,14 +125,14 @@
     "fi": "Esittelyssä: ravintola"
    },
    "sub": {
-    "en": "Fried fish & seafood · a Madrid beachfront classic",
-    "es": "Pescaíto frito y marisco · clásico de la playa de Madrid",
-    "de": "Frittierter Fisch & Meeresfrüchte · Strandklassiker in Madrid",
-    "fr": "Petite friture & fruits de mer · classique du front de mer à Madrid",
-    "sv": "Friterad fisk & skaldjur · en strandklassiker i Madrid",
-    "no": "Frityrstekt fisk & sjømat · en strandklassiker i Madrid",
-    "da": "Friteret fisk & skaldyr · en strandklassiker i Madrid",
-    "fi": "Paistettua kalaa & äyriäisiä · Madridn rantaklassikko"
+    "en": "Fried fish & seafood · a Málaga beachfront classic",
+    "es": "Pescaíto frito y marisco · clásico de la playa de Málaga",
+    "de": "Frittierter Fisch & Meeresfrüchte · Strandklassiker in Málaga",
+    "fr": "Petite friture & fruits de mer · classique du front de mer à Málaga",
+    "sv": "Friterad fisk & skaldjur · en strandklassiker i Málaga",
+    "no": "Frityrstekt fisk & sjømat · en strandklassiker i Málaga",
+    "da": "Friteret fisk & skaldyr · en strandklassiker i Málaga",
+    "fi": "Paistettua kalaa & äyriäisiä · Málagan rantaklassikko"
    },
    "cta": {
     "en": "Famous portion auction →",
@@ -188,7 +188,7 @@
    "bg": "linear-gradient(160deg,#fbf6ee,#efe3d2)",
    "light": true,
    "name": "Happy Days",
-   "url": "https://happydaysMadrid.com/",
+   "url": "https://happydaysfuengirola.com/",
    "expires": "2026-08-06",
    "ribbon": {
     "en": "Featured Danish restaurant",
@@ -201,14 +201,14 @@
     "fi": "Esittelyssä: tanskalainen ravintola"
    },
    "sub": {
-    "en": "Smørrebrød & all-you-can-eat buffet · Madrid since 1982",
-    "es": "Smørrebrød y bufé libre · Madrid desde 1982",
-    "de": "Smørrebrød & All-you-can-eat-Buffet · Madrid seit 1982",
-    "fr": "Smørrebrød & buffet à volonté · Madrid depuis 1982",
-    "sv": "Smørrebrød & all-you-can-eat-buffé · Madrid sedan 1982",
-    "no": "Smørrebrød & all-you-can-eat-buffet · Madrid siden 1982",
-    "da": "Smørrebrød & tag-selv-buffet · Madrid siden 1982",
-    "fi": "Smørrebrød & all-you-can-eat-buffet · Madrid vuodesta 1982"
+    "en": "Smørrebrød & all-you-can-eat buffet · Fuengirola since 1982",
+    "es": "Smørrebrød y bufé libre · Fuengirola desde 1982",
+    "de": "Smørrebrød & All-you-can-eat-Buffet · Fuengirola seit 1982",
+    "fr": "Smørrebrød & buffet à volonté · Fuengirola depuis 1982",
+    "sv": "Smørrebrød & all-you-can-eat-buffé · Fuengirola sedan 1982",
+    "no": "Smørrebrød & all-you-can-eat-buffet · Fuengirola siden 1982",
+    "da": "Smørrebrød & tag-selv-buffet · Fuengirola siden 1982",
+    "fi": "Smørrebrød & all-you-can-eat-buffet · Fuengirola vuodesta 1982"
    },
    "cta": {
     "en": "Visit →",
@@ -239,14 +239,14 @@
     "fi": "Esittelyssä: skandinaavinen ravintola"
    },
    "sub": {
-    "en": "Authentic smørrebrød & Scandinavian kitchen · Madrid",
-    "es": "Auténtico smørrebrød y cocina escandinava · Madrid",
-    "de": "Authentisches Smørrebrød & skandinavische Küche · Madrid",
-    "fr": "Smørrebrød authentique & cuisine scandinave · Madrid",
-    "sv": "Äkta smørrebrød & skandinaviskt kök · Madrid",
-    "no": "Autentisk smørrebrød & skandinavisk kjøkken · Madrid",
-    "da": "Autentisk smørrebrød & skandinavisk køkken · Madrid",
-    "fi": "Aitoa smørrebrødiä & skandinaavista keittiötä · Madrid"
+    "en": "Authentic smørrebrød & Scandinavian kitchen · La Cala de Mijas",
+    "es": "Auténtico smørrebrød y cocina escandinava · La Cala de Mijas",
+    "de": "Authentisches Smørrebrød & skandinavische Küche · La Cala de Mijas",
+    "fr": "Smørrebrød authentique & cuisine scandinave · La Cala de Mijas",
+    "sv": "Äkta smørrebrød & skandinaviskt kök · La Cala de Mijas",
+    "no": "Autentisk smørrebrød & skandinavisk kjøkken · La Cala de Mijas",
+    "da": "Autentisk smørrebrød & skandinavisk køkken · La Cala de Mijas",
+    "fi": "Aitoa smørrebrødiä & skandinaavista keittiötä · La Cala de Mijas"
    },
    "cta": {
     "en": "Visit →",

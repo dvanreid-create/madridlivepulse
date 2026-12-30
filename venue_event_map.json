@@ -2,6 +2,7 @@
  "venues": {
   "elsol_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "the ultimate stone roses en madrid": {
      "url": "https://mutick.com/e/entradas-the-ultimate-stone-roses-madrid",
@@ -17,11 +18,57 @@
      "url": "https://mutick.com/e/entradas-cosimo-the-hot-coals-madrid-2027",
      "date": "12/01/2027",
      "venue_name": "Cosimo & The Hot Coals en Madrid"
+    },
+    "dynamite shakers en madrid": {
+     "url": "https://mutick.com/e/entradas-dynamite-shakers-madrid",
+     "date": "19/01/2027",
+     "venue_name": "DYNAMITE SHAKERS en Madrid"
+    },
+    "jesus jones en madrid cancelado": {
+     "url": "https://mutick.com/e/entradas-jesus-jones-madrid",
+     "date": "11/02/2027",
+     "venue_name": "JESUS JONES (UK) en Madrid - CANCELADO"
+    },
+    "niebla sonica en madrid": {
+     "url": "https://mutick.com/e/entradas-niebla-sonica-madrid",
+     "date": "20/02/2027",
+     "venue_name": "NIEBLA SÓNICA en Madrid"
+    },
+    "the fleshtones en madrid": {
+     "url": "https://mutick.com/e/the-fleshtones-gira-50o-aniversario-en-madrid",
+     "date": "24/02/2027",
+     "venue_name": "THE FLESHTONES (Gira 50º aniversario) en Madrid"
+    },
+    "iberian tour en madrid": {
+     "url": "https://mutick.com/e/entradas-iberian-tour-madrid",
+     "date": "11/03/2027",
+     "venue_name": "IBERIAN TOUR en Madrid"
+    },
+    "la bande son imaginaire en madrid": {
+     "url": "https://mutick.com/e/entradas-la-bande-son-imaginaire-madrid-2027",
+     "date": "18/04/2027",
+     "venue_name": "La bande-son imaginaire en Madrid"
+    },
+    "nite en madrid": {
+     "url": "https://mutick.com/e/entradas-nite-madrid",
+     "date": "10/06/2027",
+     "venue_name": "NITE (USA) en Madrid"
+    },
+    "escape with romeo en madrid": {
+     "url": "https://mutick.com/e/entradas-escape-with-romeo-madrid",
+     "date": "07/10/2027",
+     "venue_name": "ESCAPE WITH ROMEO en Madrid"
+    },
+    "clearwater creedence revival en madrid": {
+     "url": "https://mutick.com/e/entradas-clearwater-creedence-revival-madrid-2027",
+     "date": "13/10/2027",
+     "venue_name": "Clearwater Creedence Revival (UK&USA) en Madrid"
     }
    }
   },
   "maravillas_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "nochevieja en maravillas madrid": {
      "url": "https://mutick.com/e/nochevieja-2026-en-maravillas",
@@ -43,25 +90,67 @@
      "date": "14/01/2027",
      "venue_name": "IMNOTCOLD en Madrid"
     },
-    "cmte en madrid": {
-     "url": "https://mutick.com/e/cmte-en-madrid",
-     "date": "15/01/2027",
-     "venue_name": "CMTE en Madrid"
+    "soul lads project en madrid": {
+     "url": "https://mutick.com/e/soul-lads-project-en-madrid",
+     "date": "16/01/2027",
+     "venue_name": "SOUL LADS PROJECT en Madrid"
+    },
+    "tiger and milk mia salazar en madrid": {
+     "url": "https://mutick.com/e/tiger-and-milk-mia-salazar",
+     "date": "22/01/2027",
+     "venue_name": "Tiger and Milk + Mia Salazar en Madrid"
+    },
+    "53drew ajoke en madrid": {
+     "url": "https://mutick.com/e/53drew-ajoke-en-madrid",
+     "date": "29/01/2027",
+     "venue_name": "53DREW + AJOKE en Madrid"
+    },
+    "recreativos con cinco duros en madrid": {
+     "url": "https://mutick.com/e/recreativos-con-cinco-duros-en-madrid-2",
+     "date": "30/01/2027",
+     "venue_name": "RECREATIVOS CON CINCO DUROS en Madrid"
+    },
+    "cactus railroad company muddy boots en madrid": {
+     "url": "https://mutick.com/e/cactus-railroad-company-muddy-boots-en-madrid",
+     "date": "06/02/2027",
+     "venue_name": "CACTUS RAILROAD COMPANY + MUDDY BOOTS en Madrid"
+    },
+    "guiye acople willowisp en madrid": {
+     "url": "https://mutick.com/e/guiye-acople-willowisp-en-madrid",
+     "date": "11/02/2027",
+     "venue_name": "GUIYE + ACOPLE + WILLOWISP en Madrid"
+    },
+    "victoria lerma en madrid": {
+     "url": "https://mutick.com/e/victoria-lerma-en-madrid",
+     "date": "11/06/2027",
+     "venue_name": "VICTORIA LERMA en Madrid"
     }
    }
   },
   "cassette_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "nochevieja en cassette 2026 madrid": {
      "url": "https://mutick.com/e/nochevieja-2026",
      "date": "01/01/2027",
      "venue_name": "NOCHEVIEJA EN CASSETTE 2026 - Madrid"
+    },
+    "mar casak cassette madrid": {
+     "url": "https://mutick.com/e/mar-casak",
+     "date": "16/01/2027",
+     "venue_name": "MAR CASAK - CASSETTE - Madrid"
+    },
+    "latrupe cassette madrid": {
+     "url": "https://mutick.com/e/latrupe-en-cassette-05-03-27",
+     "date": "05/03/2027",
+     "venue_name": "LATRUPE - CASSETTE  - Madrid"
     }
    }
   },
   "tempoclub_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "nochevieja en tempo club madrid": {
      "url": "https://mutick.com/e/entradas-noche-vieja-2026-tempo-club-madrid",
@@ -77,11 +166,202 @@
      "url": "https://mutick.com/e/atokateja-tempo-club-madrid",
      "date": "09/01/2027",
      "venue_name": "ATOKATEJA - Tempo Club - Madrid"
+    },
+    "red cactus tempo club madrid": {
+     "url": "https://mutick.com/e/red-cactus-tempo-club-madrid",
+     "date": "15/01/2027",
+     "venue_name": "RED CACTUS - Tempo Club - Madrid"
+    },
+    "the noisys tempo club madrid": {
+     "url": "https://mutick.com/e/the-noisys-tempo-club-madrid",
+     "date": "16/01/2027",
+     "venue_name": "THE NOISYS - Tempo Club - Madrid"
+    },
+    "biodramina mood tempo club madrid": {
+     "url": "https://mutick.com/e/biodramina-mood-tempo-club-madrid",
+     "date": "22/01/2027",
+     "venue_name": "BIODRAMINA MOOD - Tempo Club - Madrid"
+    },
+    "santa canela puya tempo club madrid": {
+     "url": "https://mutick.com/e/santa-canela-puya-tempo-club-madrid",
+     "date": "23/01/2027",
+     "venue_name": "SANTA CANELA + PUYA - Tempo Club - Madrid"
+    },
+    "miss davis and the forty fives tempo club madrid": {
+     "url": "https://mutick.com/e/miss-davis-the-forty-fives-tempo-club-madrid",
+     "date": "23/01/2027",
+     "venue_name": "MISS DAVIS & THE FORTY-FIVES - Tempo Club - Madrid"
+    },
+    "celia carballo cancelado": {
+     "url": "https://mutick.com/e/celia-carballo-tempo-club-madrid",
+     "date": "23/01/2027",
+     "venue_name": "CELIA CARBALLO - CANCELADO"
+    },
+    "raquel miguez en tempo club madrid": {
+     "url": "https://mutick.com/e/raquel-miguez-pop-alternativo",
+     "date": "28/01/2027",
+     "venue_name": "RAQUEL MÍGUEZ en Tempo Club Madrid"
+    },
+    "the swingin pott tempo club madrid": {
+     "url": "https://mutick.com/e/the-swingin-pott-tempo-club-madrid",
+     "date": "29/01/2027",
+     "venue_name": "THE SWINGIN’ POTT - Tempo Club - Madrid"
+    },
+    "control remoto tempo club madrid": {
+     "url": "https://mutick.com/e/control-remoto-tempo-club-madrid",
+     "date": "30/01/2027",
+     "venue_name": "CONTROL REMOTO - Tempo Club - Madrid"
+    },
+    "soulift tempo club madrid": {
+     "url": "https://mutick.com/e/soulift-tempo-club-madrid-2",
+     "date": "30/01/2027",
+     "venue_name": "SOULIFT - Tempo Club - Madrid"
+    },
+    "flamenco etnico tempo club madrid": {
+     "url": "https://mutick.com/e/flamenco-etnico-tempo-club-madrid",
+     "date": "04/02/2027",
+     "venue_name": "FLAMENCO ÉTNICO - Tempo club - Madrid"
+    },
+    "melting shakers tempo club madrid": {
+     "url": "https://mutick.com/e/melting-shakers-tempo-club-madrid-2",
+     "date": "05/02/2027",
+     "venue_name": "MELTING SHAKERS - Tempo Club - Madrid"
+    },
+    "ago tempo club madrid": {
+     "url": "https://mutick.com/e/ago-tempo-club-madrid",
+     "date": "06/02/2027",
+     "venue_name": "AGO - Tempo Club - Madrid"
+    },
+    "j m boix trio tempo club madrid": {
+     "url": "https://mutick.com/e/j-m-boix-trio-tempo-cliub-madrid",
+     "date": "06/02/2027",
+     "venue_name": "J.M. BOIX TRÍO - Tempo Club - Madrid"
+    },
+    "ay trick tempo club madrid": {
+     "url": "https://mutick.com/e/ay-trick-tempo-club-madrid-3",
+     "date": "13/02/2027",
+     "venue_name": "AY TRICK! - Tempo Club - Madrid"
+    },
+    "saturnales tempo club madrid": {
+     "url": "https://mutick.com/e/saturnales-tempo-club-madrid-2",
+     "date": "18/02/2027",
+     "venue_name": "SATURNALES - Tempo Club - Madrid"
+    },
+    "bas kisjes bigband tempo club madrid": {
+     "url": "https://mutick.com/e/bas-kisjes-bigband-tempo-club-madrid",
+     "date": "21/02/2027",
+     "venue_name": "BAS KISJES BIGBAND - Tempo Club - Madrid"
+    },
+    "brigida tempo club madrid": {
+     "url": "https://mutick.com/e/brigida-tempo-club-madrid",
+     "date": "25/02/2027",
+     "venue_name": "BRÍGIDA - Tempo Club - Madrid"
+    },
+    "protozoo paula vogel el perro madrid": {
+     "url": "https://mutick.com/e/protozoo-paula-vogel-el-perro-madrid",
+     "date": "26/02/2027",
+     "venue_name": "PROTOZOO + PAULA VOGEL - El Perro - Madrid"
+    },
+    "nauci gold tempo club madrid": {
+     "url": "https://mutick.com/e/nauci-gold-tempo-club-madrid",
+     "date": "26/02/2027",
+     "venue_name": "NAUCI GOLD - Tempo Club - Madrid"
+    },
+    "ripe tempo club madrid": {
+     "url": "https://mutick.com/e/ripe-tempo-club-madrid",
+     "date": "06/03/2027",
+     "venue_name": "RIPE - Tempo Club - Madrid"
+    },
+    "aitor castells tempo club madrid": {
+     "url": "https://mutick.com/e/aitor-castells-tempo-club-madrid",
+     "date": "11/03/2027",
+     "venue_name": "AITOR CASTELLS - Tempo Club - Madrid"
+    },
+    "blanca la almendrita tempo club madrid": {
+     "url": "https://mutick.com/e/blanca-la-almendrita-tempo-club-madrid",
+     "date": "12/03/2027",
+     "venue_name": "BLANCA LA ALMENDRITA - Tempo Club - Madrid"
+    },
+    "dilenna tempo club madrid": {
+     "url": "https://mutick.com/e/dilenna-tempo-club-madrid",
+     "date": "13/03/2027",
+     "venue_name": "DILENNA - Tempo Club - Madrid"
+    },
+    "nova tempo club madrid": {
+     "url": "https://mutick.com/e/nova-tempo-club-madrid",
+     "date": "14/03/2027",
+     "venue_name": "NOVA - Tempo Club - Madrid"
+    },
+    "funky times tempo club madrid": {
+     "url": "https://mutick.com/e/funky-times-tempo-club-madrid",
+     "date": "19/03/2027",
+     "venue_name": "FUNKY TIMES - Tempo Club - Madrid"
+    },
+    "joey keysade trio tempo club madrid": {
+     "url": "https://mutick.com/e/joey-keysade-trio-tempo-club-madrid",
+     "date": "24/03/2027",
+     "venue_name": "JOEY KEYSADE TRÍO - Tempo Club - Madrid"
+    },
+    "jose carlos escobar tempo club madrid": {
+     "url": "https://mutick.com/e/jose-carlos-escobar-tempo-club-madrid",
+     "date": "01/04/2027",
+     "venue_name": "JOSÉ CARLOS ESCOBAR - Tempo Club - Madrid"
+    },
+    "angel rostaing joel reyes tempo club madrid": {
+     "url": "https://mutick.com/e/angel-rostaing-joel-reyes-tempo-club-madrid",
+     "date": "03/04/2027",
+     "venue_name": "ÁNGEL ROSTAING + JOEL REYES - Tempo Club - Madrid"
+    },
+    "wasabi cru tempo club madrid": {
+     "url": "https://mutick.com/e/wasabi-cru-tempo-club-madrid-2",
+     "date": "03/04/2027",
+     "venue_name": "WASABI CRU - Tempo Club - Madrid"
+    },
+    "baschattas tempo club tempo club": {
+     "url": "https://mutick.com/e/baschattas-tempo-club-tempo-club",
+     "date": "04/04/2027",
+     "venue_name": "BASCHATTAS - Tempo Club - Tempo Club"
+    },
+    "aurora clara tempo club madrid": {
+     "url": "https://mutick.com/e/aurora-clara-tempo-club-madrid",
+     "date": "08/04/2027",
+     "venue_name": "AURORA CLARA - Tempo Club - Madrid"
+    },
+    "the next movement tempo club madrid": {
+     "url": "https://mutick.com/e/the-next-movement-tempo-club-madrid",
+     "date": "09/04/2027",
+     "venue_name": "THE NEXT MOVEMENT - Tempo Club - Madrid"
+    },
+    "ras kuko tempo club madrid": {
+     "url": "https://mutick.com/e/ras-kuko-tempo-club-madrid",
+     "date": "16/04/2027",
+     "venue_name": "RAS KUKO - Tempo Club -Madrid"
+    },
+    "the gluttonys tempo club madrid": {
+     "url": "https://mutick.com/e/the-gluttonys-tempo-club-madrid",
+     "date": "17/04/2027",
+     "venue_name": "THE GLUTTONYS - Tempo Club - Madrid"
+    },
+    "groove nazar tempo club madrid": {
+     "url": "https://mutick.com/e/groove-nazar-tempo-club-madrid-2",
+     "date": "17/04/2027",
+     "venue_name": "GROOVE NAZAR - Tempo Club - Madrid"
+    },
+    "vivaluna tempo club madrid": {
+     "url": "https://mutick.com/e/vivaluna-tempo-club-madrid",
+     "date": "24/04/2027",
+     "venue_name": "VIVALUNA - Tempo Club - Madrid"
+    },
+    "acid musgo tempo club": {
+     "url": "https://mutick.com/e/acid-musgo-neo-soul-acid-jazz-electronica-tempo-club",
+     "date": "21/05/2027",
+     "venue_name": "ACID MUSGO (Neo-Soul / Acid Jazz / Electrónica) - Tempo Club"
     }
    }
   },
   "fotomaton_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "srta trueno negro sierra en madrid": {
      "url": "https://mutick.com/e/entradas-srta-trueno-negro-sierra-en-madrid-fotomaton",
@@ -97,11 +377,57 @@
      "url": "https://mutick.com/e/entradas-veta-ornamento-y-delito-en-madrid-fotomaton",
      "date": "15/01/2027",
      "venue_name": "VETA + ORNAMENTO Y DELITO PM en Madrid"
+    },
+    "miedo medio hermano en madrid": {
+     "url": "https://mutick.com/e/entradas-miedo-medio-hermano-en-madrid-fotomaton",
+     "date": "23/01/2027",
+     "venue_name": "MIEDO + MEDIO HERMANO en Madrid"
+    },
+    "playa espectral yovoy en madrid": {
+     "url": "https://mutick.com/e/entradas-playa-espectral-yovoy-en-madrid-fotomaton",
+     "date": "23/01/2027",
+     "venue_name": "PLAYA ESPECTRAL + YOVOY en Madrid"
+    },
+    "charlas musicales una vision de la industria musical madrid": {
+     "url": "https://mutick.com/e/una-vision-de-la-industria-musical-en-madrid",
+     "date": "28/01/2027",
+     "venue_name": "Charlas musicales, una visión de la industria musical - Madrid"
+    },
+    "ricardo vicente en madrid": {
+     "url": "https://mutick.com/e/entradas-ricardo-vicente-20-aniversario-fotomaton-madrid",
+     "date": "30/01/2027",
+     "venue_name": "RICARDO VICENTE en Madrid"
+    },
+    "el grito de newton en madrid": {
+     "url": "https://mutick.com/e/entradas-el-grito-de-newton-en-madrid-fotomaton",
+     "date": "05/02/2027",
+     "venue_name": "EL GRITO DE NEWTON en Madrid"
+    },
+    "los belter en madrid": {
+     "url": "https://mutick.com/e/entradas-los-belter-en-madrid-fotomaton",
+     "date": "06/02/2027",
+     "venue_name": "LOS BELTER en Madrid"
+    },
+    "felix lineker en madrid": {
+     "url": "https://mutick.com/e/entradas-felix-lineker-en-madrid-fotomaton-2",
+     "date": "20/02/2027",
+     "venue_name": "FELIX LINEKER en Madrid"
+    },
+    "dima midborn inturist en madrid": {
+     "url": "https://mutick.com/e/entradas-dima-midborn-inturist-en-madrid-fotomaton",
+     "date": "27/02/2027",
+     "venue_name": "DIMA MIDBORN + INTURIST en Madrid"
+    },
+    "sabore bicoro en madrid": {
+     "url": "https://mutick.com/e/entradas-sabore-bicoro-en-madrid-fotomaton",
+     "date": "05/03/2027",
+     "venue_name": "SABORE BICORO en Madrid"
     }
    }
   },
   "elperro_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "los primos el perro club madrid": {
      "url": "https://mutick.com/e/los-primos-el-perro-club-madrid",
@@ -112,21 +438,193 @@
      "url": "https://mutick.com/e/red-moon-rise-before-my-time-el-perro-club-madrid",
      "date": "09/01/2027",
      "venue_name": "RED MOON RISE + BEFORE MY TIME - El Perro Club - Madrid"
+    },
+    "pisco pomelo ego carajo el perro madrid": {
+     "url": "https://mutick.com/e/pisco-pomelo-ego-carajo",
+     "date": "15/01/2027",
+     "venue_name": "PISCO POMELO + EGO CARAJO - El Perro - Madrid"
+    },
+    "sonora el perro club madrid agotadas": {
+     "url": "https://mutick.com/e/sonora-el-perro-club-madrid",
+     "date": "16/01/2027",
+     "venue_name": "SONORA - El Perro Club - Madrid - AGOTADAS"
+    },
+    "laura rivera el perro club madrid": {
+     "url": "https://mutick.com/e/laura-rivera-el-perro-club-madrid",
+     "date": "21/01/2027",
+     "venue_name": "LAURA RIVERA - El Perro club - Madrid"
+    },
+    "caravana san vicente el perro club madrid": {
+     "url": "https://mutick.com/e/caravana-san-vicente-el-perro-club-madrid",
+     "date": "22/01/2027",
+     "venue_name": "CARAVANA SAN VICENTE - El Perro Club - Madrid"
+    },
+    "los unmasked cancelado": {
+     "url": "https://mutick.com/e/los-unmasked-el-perro-club-madrid",
+     "date": "22/01/2027",
+     "venue_name": "LOS UNMASKED - CANCELADO"
+    },
+    "sr bizarro desarte el perro club madrid": {
+     "url": "https://mutick.com/e/sr-bizarro-el-perro-club-madrid",
+     "date": "23/01/2027",
+     "venue_name": "SR BIZARRO + DESARTE - El Perro Club - Madrid"
+    },
+    "per verso el perro club madrid": {
+     "url": "https://mutick.com/e/per-verso-el-perro-club-madrid",
+     "date": "28/01/2027",
+     "venue_name": "PER VERSO - El Perro Club - Madrid"
+    },
+    "nivel zero lara plaza el perro club madrid": {
+     "url": "https://mutick.com/e/nivel-zero-lara-plaza",
+     "date": "29/01/2027",
+     "venue_name": "NIVEL ZERO + LARA PLAZA - El Perro Club - Madrid"
+    },
+    "romantica sekta el perro club madrid": {
+     "url": "https://mutick.com/e/romantica-sekta-el-perro-club-madrid",
+     "date": "30/01/2027",
+     "venue_name": "ROMÁNTICA SEKTA - El Perro Club - Madrid"
+    },
+    "the crazy nineties el perro club madrid": {
+     "url": "https://mutick.com/e/the-crazy-nineties-el-perro-club-madrid-2",
+     "date": "05/02/2027",
+     "venue_name": "THE CRAZY NINETIES - El Perro Club - Madrid"
+    },
+    "airblues el perro club madrid": {
+     "url": "https://mutick.com/e/airblues-el-perro-club-madrid",
+     "date": "06/02/2027",
+     "venue_name": "AIRBLUES - El Perro Club - Madrid"
+    },
+    "mario morante y los demonios el perro club madrid": {
+     "url": "https://mutick.com/e/mario-morante-y-los-demonios-el-perro-club-madrid",
+     "date": "11/02/2027",
+     "venue_name": "MARIO MORANTE Y LOS DEMONIOS - El Perro Club - Madrid"
+    },
+    "meteora el perro club madrid": {
+     "url": "https://mutick.com/e/meteora-el-perro-club-madrid",
+     "date": "12/02/2027",
+     "venue_name": "METEORA - El Perro Club - Madrid"
+    },
+    "rojim impersonal el perro club madrid": {
+     "url": "https://mutick.com/e/rojim-impersonal-el-perro-club-madrid",
+     "date": "14/02/2027",
+     "venue_name": "ROJIM + IMPERSONAL - El Perro Club - Madrid"
+    },
+    "bakan om and poseck jr el perro club madrid": {
+     "url": "https://mutick.com/e/bakan-om-poseck-jr-el-perro-club-madrid",
+     "date": "18/02/2027",
+     "venue_name": "BAKAN OM & POSECK JR - El Perro Club - Madrid"
+    },
+    "betterdays el perro club madrid": {
+     "url": "https://mutick.com/e/betterdays-el-perro-club-madrid",
+     "date": "19/02/2027",
+     "venue_name": "BETTERDAYS - El Perro Club - Madrid"
+    },
+    "mr cobol z brass el perro club madrid": {
+     "url": "https://mutick.com/e/mr-cobol-z-brass-el-perro-club-madrid",
+     "date": "20/02/2027",
+     "venue_name": "MR COBOL + Z'BRASS - El Perro Club - Madrid"
+    },
+    "protozoo paula vogel el perro madrid": {
+     "url": "https://mutick.com/e/protozoo-paula-vogel-el-perro-madrid",
+     "date": "26/02/2027",
+     "venue_name": "PROTOZOO + PAULA VOGEL - El Perro - Madrid"
+    },
+    "dseed seymor el perro club madrid": {
+     "url": "https://mutick.com/e/dseed-seymor-el-perro-club-madrid",
+     "date": "27/02/2027",
+     "venue_name": "DSEED + SEYMOR - El Perro Club - Madrid"
+    },
+    "setenta y uno deseo blinsen el perro club madrid": {
+     "url": "https://mutick.com/e/setenta-y-uno-deseo-blinsen-el-perro-club-madrid",
+     "date": "28/02/2027",
+     "venue_name": "SETENTA Y UNO + DESEO BLINSEN - El Perro Club - Madrid"
+    },
+    "aciz el perro club madrid": {
+     "url": "https://mutick.com/e/aciz-el-perro-club-madrid-2",
+     "date": "05/03/2027",
+     "venue_name": "ACIZ - El Perro Club - Madrid"
+    },
+    "tramposo el perro club madrid": {
+     "url": "https://mutick.com/e/tramposo-el-perro-club-madrid",
+     "date": "06/03/2027",
+     "venue_name": "TRAMPOSO - El Perro Club - Madrid"
+    },
+    "rincarnation el perro club madrid": {
+     "url": "https://mutick.com/e/raeincarnation-el-perro-club-madrid",
+     "date": "11/03/2027",
+     "venue_name": "RÆINCARNATION - El Perro Club - Madrid"
+    },
+    "las intrusas en perro club madrid": {
+     "url": "https://mutick.com/e/entradas-las-intrusas-el-perro-madrid",
+     "date": "12/03/2027",
+     "venue_name": "LAS INTRUSAS en Perro Club Madrid"
+    },
+    "plattenbau pulso vacio el perro club madrid": {
+     "url": "https://mutick.com/e/plattenbau-pulso-vacio-el-perro-club-madrid",
+     "date": "13/03/2027",
+     "venue_name": "PLATTENBAU - PULSO VACÍO - El Perro Club - Madrid"
+    },
+    "delta tango romeo el perro club madrid": {
+     "url": "https://mutick.com/e/delta-tango-romeo-el-perro-club-madrid",
+     "date": "19/03/2027",
+     "venue_name": "DELTA TANGO ROMEO - El Perro Club - Madrid"
+    },
+    "head holes fringes el perro club madrid": {
+     "url": "https://mutick.com/e/head-holes-fringes-el-perro-club-madrid",
+     "date": "27/03/2027",
+     "venue_name": "HEAD HOLES + FRINGES - El Perro Club - Madrid"
+    },
+    "cerebro enano el perro club madrid": {
+     "url": "https://mutick.com/e/cerebro-enano-el-perro-club-madrid",
+     "date": "02/04/2027",
+     "venue_name": "CEREBRO ENANO - El Perro Club - Madrid"
+    },
+    "clara mente el perro madrid": {
+     "url": "https://mutick.com/e/clara-mente-el-perro-madrid",
+     "date": "16/04/2027",
+     "venue_name": "CLARA MENTE - El Perro - Madrid"
+    },
+    "ataque de ansiedad el perro club madrid": {
+     "url": "https://mutick.com/e/ataque-de-ansiedad-el-perro-club-madrid",
+     "date": "30/04/2027",
+     "venue_name": "ATAQUE DE ANSIEDAD - El Perro Club - Madrid"
+    },
+    "tes el perro club madrid": {
+     "url": "https://mutick.com/e/tes-el-perro-club-madrid",
+     "date": "22/05/2027",
+     "venue_name": "TES - El Perro Club - Madrid"
     }
    }
   },
   "revilive_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "adrian vandenberg tabu en madrid ultimas entradas": {
      "url": "https://mutick.com/e/entradas-adrian-vandenberg-en-madrid",
      "date": "08/01/2027",
      "venue_name": "ADRIAN VANDENBERG + Tabu en Madrid - últimas entradas!"
+    },
+    "firewind en madrid": {
+     "url": "https://mutick.com/e/entradas-firewind-madrid",
+     "date": "01/04/2027",
+     "venue_name": "FIREWIND en Madrid"
+    },
+    "marcel riesco ray allen and band the hick raiders rock n roarin viii en madrid": {
+     "url": "https://mutick.com/e/entradas-rock-n-roarin-rockersaurios-madrid-2027",
+     "date": "10/04/2027",
+     "venue_name": "MARCEL RIESCO + RAY ALLEN & BAND + THE HICK RAIDERS • ROCK N ROARIN VIII en Madrid"
+    },
+    "a foreigners journey tributo en madrid": {
+     "url": "https://mutick.com/e/entradas-foreigners-journey-madrid",
+     "date": "28/05/2027",
+     "venue_name": "A FOREIGNERS JOURNEY (UK) Tributo en Madrid"
     }
    }
   },
   "elespacio_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "cosimo the hot coals con elisabet solo taller madrid": {
      "url": "https://mutick.com/e/entradas-cosimo-the-hot-coals-espacio-madrid",
@@ -137,21 +635,258 @@
   },
   "cafeberlin_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "gitano de palo en madrid": {
      "url": "https://mutick.com/e/entradas-gitano-de-palo-madrid-2027",
      "date": "14/01/2027",
      "venue_name": "GITANO DE PALO en Madrid"
+    },
+    "miguel marcos en madrid": {
+     "url": "https://mutick.com/e/entradas-miguel-marcos-madrid",
+     "date": "19/02/2027",
+     "venue_name": "MIGUEL MARCOS en Madrid"
+    },
+    "farther on en madrid": {
+     "url": "https://mutick.com/e/entradas-farther-on-madrid-2027",
+     "date": "03/04/2027",
+     "venue_name": "FARTHER ON en Madrid"
+    },
+    "voowill en cafe berlin madrid": {
+     "url": "https://mutick.com/e/entradas-voowill-madrid",
+     "date": "09/04/2027",
+     "venue_name": "VOOWILL en Café Berlin Madrid"
+    },
+    "larry campbell and teresa williams en madrid": {
+     "url": "https://mutick.com/e/entradas-larry-campbell-teresa-williams-madrid",
+     "date": "04/05/2027",
+     "venue_name": "Larry Campbell & Teresa Williams (USA) en Madrid"
+    },
+    "caballero reynaldo and the grand kazoo en madrid": {
+     "url": "https://mutick.com/e/entradas-caballero-reynaldo-madrid",
+     "date": "26/06/2027",
+     "venue_name": "CABALLERO REYNALDO & The Grand Kazoo en Madrid"
+    }
+   }
+  },
+  "villanos_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "corizonas en madrid": {
+     "url": "https://mutick.com/e/corizonas-en-madrid-sala-villanos",
+     "date": "04/02/2027",
+     "venue_name": "CORIZONAS en Madrid"
+    },
+    "jared james nichols en madrid": {
+     "url": "https://mutick.com/e/jared-james-nichols-en-madrid-3",
+     "date": "12/02/2027",
+     "venue_name": "JARED JAMES NICHOLS (USA) en Madrid"
+    },
+    "vargas blues band en madrid": {
+     "url": "https://mutick.com/e/vargas-blues-band-en-madrid",
+     "date": "19/03/2027",
+     "venue_name": "VARGAS BLUES BAND en Madrid"
+    }
+   }
+  },
+  "mobydick_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "diagnostico binario en madrid": {
+     "url": "https://mutick.com/e/entradas-diagnostico-binario-madrid",
+     "date": "12/02/2027",
+     "venue_name": "DIAGNÓSTICO BINARIO en Madrid"
+    }
+   }
+  },
+  "wurlitzer_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "mad psych fest it it anita terrestre en madrid": {
+     "url": "https://mutick.com/e/mad-psych-fest-it-it-anita-terrestre-en-madrid",
+     "date": "16/02/2027",
+     "venue_name": "Mad Psych Fest: IT IT ANITA + TERRESTRE en Madrid"
+    },
+    "mark eitzel en madrid": {
+     "url": "https://mutick.com/e/mark-eitzel-en-madrid",
+     "date": "02/03/2027",
+     "venue_name": "MARK EITZEL (USA) en Madrid"
+    },
+    "mad psych fest doom noo yelbek en madrid": {
+     "url": "https://mutick.com/e/mad-psych-fest-doom-noo-yelbek-en-madrid",
+     "date": "17/03/2027",
+     "venue_name": "Mad Psych Fest: DOOM! NOO YELBEK en Madrid"
+    },
+    "mad psych fest gros coeur en madrid": {
+     "url": "https://mutick.com/e/mad-psych-fest-gros-coeur-en-madrid",
+     "date": "06/04/2027",
+     "venue_name": "Mad Psych Fest: GROS COEUR en Madrid"
+    }
+   }
+  },
+  "copernico_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "she past away en madrid": {
+     "url": "https://mutick.com/e/entradas-she-past-away-madrid-2027",
+     "date": "19/02/2027",
+     "venue_name": "SHE PAST AWAY en Madrid"
+    }
+   }
+  },
+  "godfather_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "fiesta 40 aniversario metallicko en madrid": {
+     "url": "https://mutick.com/e/entradas-fiesta-40-aniversario-metallicko-madrid",
+     "date": "19/02/2027",
+     "venue_name": "Fiesta 40 aniversario Metallicko en Madrid"
+    }
+   }
+  },
+  "casajuglar_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "melliza helen helen en madrid": {
+     "url": "https://mutick.com/e/concierto-melliza-helen-helen-2",
+     "date": "21/01/2027",
+     "venue_name": "Melliza + Helen Helen en Madrid"
+    }
+   }
+  },
+  "salauni_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "band of friends barbarella and the boogie blues en madrid": {
+     "url": "https://mutick.com/e/entradas-band-of-friends-en-madrid-2",
+     "date": "20/01/2027",
+     "venue_name": "BAND of FRIENDS (UK) + Barbarella And The Boogie Blues en Madrid"
+    },
+    "ninos del brasil divina esperanza en madrid": {
+     "url": "https://mutick.com/e/entradas-ninos-del-brasil-madrid",
+     "date": "06/03/2027",
+     "venue_name": "NIÑOS DEL BRASIL + Divina Esperanza en Madrid"
+    }
+   }
+  },
+  "minusa_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "voltreakk minusa club madrid": {
+     "url": "https://mutick.com/e/voltreakk-minusa-club",
+     "date": "16/01/2027",
+     "venue_name": "VOLTREAKK @ Minusa Club - Madrid"
+    }
+   }
+  },
+  "cadavra_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "nuevo berlin en madrid": {
+     "url": "https://mutick.com/e/nuevo-berlin-en-madrid",
+     "date": "20/02/2027",
+     "venue_name": "NUEVO BERLÍN en Madrid"
     }
    }
   },
   "santaengracia_madrid": {
    "source": "https://mutick.com/l/madrid",
+   "complete": true,
    "acts": {
     "la rodriguez en madrid": {
      "url": "https://mutick.com/e/la-rodriguez",
      "date": "04/01/2027",
      "venue_name": "LA RODRIGUEZ en Madrid"
+    }
+   }
+  },
+  "aurora_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "la union en madrid": {
+     "url": "https://mutick.com/e/la-union-en-concierto",
+     "date": "04/02/2027",
+     "venue_name": "LA UNIÓN en Madrid"
+    }
+   }
+  },
+  "canopy_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "momentazos young fresh fellows en madrid": {
+     "url": "https://mutick.com/e/momentazos-young-fresh-fellows-en-madrid",
+     "date": "26/01/2027",
+     "venue_name": "Momentazos: YOUNG FRESH FELLOWS (USA) en Madrid"
+    },
+    "momentazos depedro en madrid agotadas": {
+     "url": "https://mutick.com/e/momentazos-depedro-en-madrid",
+     "date": "12/02/2027",
+     "venue_name": "MomentaZos: DEPEDRO en Madrid - AGOTADAS"
+    },
+    "momentazos the hanging stars en madrid": {
+     "url": "https://mutick.com/e/momentazos-the-hanging-stars-en-madrid",
+     "date": "15/04/2027",
+     "venue_name": "Momentazos: THE HANGING STARS (UK) en Madrid"
+    }
+   }
+  },
+  "globalclub_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "los lebreles en madrid": {
+     "url": "https://mutick.com/e/entradas-los-lebreles-madrid-2027",
+     "date": "27/02/2027",
+     "venue_name": "LOS LEBRELES en Madrid"
+    }
+   }
+  },
+  "funhouse_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "the kenneth brian band en madrid": {
+     "url": "https://mutick.com/e/the-kenneth-brian-band-usa-en-madrid-2",
+     "date": "07/04/2027",
+     "venue_name": "THE KENNETH BRIAN BAND (USA) en Madrid"
+    }
+   }
+  },
+  "nazca_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "iamx en madrid": {
+     "url": "https://mutick.com/e/entradas-iamx-madrid",
+     "date": "15/10/2027",
+     "venue_name": "IAMX (UK) en Madrid"
+    }
+   }
+  },
+  "wagon_madrid": {
+   "source": "https://mutick.com/l/madrid",
+   "complete": true,
+   "acts": {
+    "tierra santa en madrid": {
+     "url": "https://mutick.com/e/entradas-tierra-santa-madrid-2027",
+     "date": "06/11/2027",
+     "venue_name": "TIERRA SANTA en Madrid"
+    },
+    "santuario festival en madrid 2027": {
+     "url": "https://mutick.com/e/entradas-tickets-santuario-festival-madrid-2026",
+     "date": "11/12/2027",
+     "venue_name": "SANTUARIO Festival en Madrid - 2027"
     }
    }
   }
